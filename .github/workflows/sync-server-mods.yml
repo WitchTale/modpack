@@ -1,0 +1,171 @@
+name: Sync Server Mods to BisectHosting (SFTP)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'mods/common/**'
+      - 'mods/server/**'
+      - 'manifest.json'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (show diff without modifying BisectHosting)'
+        type: boolean
+        default: false
+      allow_empty:
+        description: 'Allow syncing when 0 server/common mods exist (dangerous)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: sync-bisect-sftp
+  cancel-in-progress: false
+
+jobs:
+  sync-sftp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout modpack
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install paramiko
+        run: pip install --quiet paramiko
+
+      - name: Sync mods/common + mods/server via SFTP (excluding client & optional)
+        env:
+          SFTP_HOST: ${{ secrets.BISECT_SFTP_HOST }}
+          SFTP_PORT: ${{ secrets.BISECT_SFTP_PORT }}
+          SFTP_USER: ${{ secrets.BISECT_SFTP_USER }}
+          SFTP_PASSWORD: ${{ secrets.BISECT_SFTP_PASSWORD }}
+          SFTP_MODS_DIR: ${{ secrets.BISECT_MODS_DIR }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          ALLOW_EMPTY: ${{ inputs.allow_empty || 'false' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import posixpath
+          import stat
+          import sys
+          from pathlib import Path
+          import paramiko
+
+          host = os.environ.get("SFTP_HOST", "").strip()
+          port = int(os.environ.get("SFTP_PORT", "2022").strip() or "2022")
+          user = os.environ.get("SFTP_USER", "").strip()
+          password = os.environ.get("SFTP_PASSWORD", "")
+          remote_dir = (os.environ.get("SFTP_MODS_DIR", "") or "/mods").strip() or "/mods"
+          dry_run = os.environ.get("DRY_RUN", "false").lower() == "true"
+          allow_empty = os.environ.get("ALLOW_EMPTY", "false").lower() == "true"
+
+          if not host or not user or not password:
+              print("::error::BISECT_SFTP_HOST, BISECT_SFTP_USER, or BISECT_SFTP_PASSWORD secret is not configured.")
+              sys.exit(1)
+
+          def sha1_file(path: Path) -> str:
+              h = hashlib.sha1()
+              with path.open("rb") as f:
+                  for chunk in iter(lambda: f.read(65536), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          # Collect ONLY common + server mods (never client or optional)
+          desired: dict[str, tuple[Path, str, int, str]] = {}
+          for category in ("common", "server"):
+              cat_dir = Path("mods") / category
+              if not cat_dir.is_dir():
+                  continue
+              for p in sorted(cat_dir.glob("*.jar")):
+                  if p.is_file():
+                      desired[p.name] = (p, sha1_file(p), p.stat().st_size, category)
+
+          client_count = len(list((Path("mods") / "client").glob("*.jar"))) if (Path("mods") / "client").is_dir() else 0
+          optional_count = len(list((Path("mods") / "optional").glob("*.jar"))) if (Path("mods") / "optional").is_dir() else 0
+
+          print(f"Prepared {len(desired)} server-eligible mods (common + server).")
+          print(f"Excluded {client_count} client-only mods and {optional_count} optional mods.")
+
+          if len(desired) == 0 and not allow_empty:
+              print("::error::No .jar files found in mods/common or mods/server. Aborting to prevent wiping server /mods.")
+              sys.exit(1)
+
+          transport = paramiko.Transport((host, port))
+          transport.connect(username=user, password=password)
+          sftp = paramiko.SFTPClient.from_transport(transport)
+
+          state_file_name = ".witchtale-sync-state.json"
+          remote_state_path = posixpath.join(remote_dir, state_file_name)
+
+          try:
+              try:
+                  sftp.stat(remote_dir)
+              except FileNotFoundError:
+                  if not dry_run:
+                      sftp.mkdir(remote_dir)
+
+              remote_jars: dict[str, int] = {}
+              for entry in sftp.listdir_attr(remote_dir):
+                  if stat.S_ISREG(entry.st_mode) and entry.filename.lower().endswith(".jar"):
+                      remote_jars[entry.filename] = entry.st_size
+
+              prev_hashes: dict[str, str] = {}
+              try:
+                  with sftp.open(remote_state_path, "r") as f:
+                      prev_hashes = json.loads(f.read().decode("utf-8"))
+              except Exception:
+                  prev_hashes = {}
+
+              uploaded: list[str] = []
+              updated: list[str] = []
+              unchanged: list[str] = []
+              deleted: list[str] = []
+
+              for name, (local_path, sha1, size, category) in sorted(desired.items()):
+                  remote_path = posixpath.join(remote_dir, name)
+                  if name not in remote_jars:
+                      print(f"  + UPLOAD [{category}] {name} ({size} B)")
+                      if not dry_run:
+                          sftp.put(str(local_path), remote_path)
+                      uploaded.append(f"{category}/{name}")
+                  elif remote_jars[name] != size or (name in prev_hashes and prev_hashes[name] != sha1):
+                      print(f"  ~ UPDATE [{category}] {name} ({remote_jars[name]} B -> {size} B)")
+                      if not dry_run:
+                          sftp.put(str(local_path), remote_path)
+                      updated.append(f"{category}/{name}")
+                  else:
+                      unchanged.append(name)
+
+              for remote_name in sorted(remote_jars.keys()):
+                  if remote_name not in desired:
+                      print(f"  - DELETE {remote_name}")
+                      if not dry_run:
+                          sftp.remove(posixpath.join(remote_dir, remote_name))
+                      deleted.append(remote_name)
+
+              if not dry_run:
+                  new_hashes = {name: info[1] for name, info in desired.items()}
+                  with sftp.open(remote_state_path, "w") as f:
+                      f.write(json.dumps(new_hashes, indent=2).encode("utf-8"))
+
+              summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+              if summary_path:
+                  with open(summary_path, "a", encoding="utf-8") as sf:
+                      sf.write(f"### BisectHosting SFTP Sync ({'DRY RUN' if dry_run else 'APPLIED'})\n\n")
+                      sf.write(f"- **Uploaded**: {len(uploaded)}\n")
+                      sf.write(f"- **Updated**: {len(updated)}\n")
+                      sf.write(f"- **Deleted**: {len(deleted)}\n")
+                      sf.write(f"- **Unchanged**: {len(unchanged)}\n")
+                      sf.write(f"- **Excluded (client-only + optional)**: {client_count + optional_count}\n")
+
+              print(f"Done: +{len(uploaded)} ~{len(updated)} -{len(deleted)} ={len(unchanged)}")
+          finally:
+              sftp.close()
+              transport.close()
+          PY
