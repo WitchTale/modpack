@@ -2,10 +2,10 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-09T22:38:17.1454638+00:00",
+  "updatedAtUtc": "2026-12-09T22:41:33.6736894+00:00",
   "counts": {
-    "total": 149,
-    "common": 135,
+    "total": 138,
+    "common": 124,
     "client": 9,
     "server": 2,
     "optional": 3
@@ -612,32 +612,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "letsdo-bakery-neoforge-2.1.12-sources.jar",
-      "name": "letsdo-bakery-neoforge-2.1.12-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "121c07e44473c73c1d2edfd35efeda2899462297",
-      "size": 879944,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "letsdo-bakery-neoforge-2.1.12.jar",
       "name": "letsdo-bakery-neoforge-2.1.12",
       "side": "common",
       "isOptional": false,
       "sha1": "6eb1920c3d5ee018a344a0fa8595768cd2314078",
       "size": 1087926,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "letsdo-beachparty-neoforge-2.1.5-sources.jar",
-      "name": "letsdo-beachparty-neoforge-2.1.5-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "689ae90f2a8fbd563f22a8ff849b54a04e97ee2a",
-      "size": 7504543,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -652,16 +632,6 @@
       "manualOverride": false
     },
     {
-      "fileName": "letsdo-bloomingnature-neoforge-1.1.14-sources.jar",
-      "name": "letsdo-bloomingnature-neoforge-1.1.14-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "4724159cee5efdf10c7834e1b4b713494ed81c5c",
-      "size": 3113345,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "letsdo-bloomingnature-neoforge-1.1.14.jar",
       "name": "letsdo-bloomingnature-neoforge-1.1.14",
       "side": "common",
@@ -672,32 +642,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "letsdo-brewery-neoforge-2.1.15-sources.jar",
-      "name": "letsdo-brewery-neoforge-2.1.15-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "bd97ca908079242986ddf399cc1d60e79f07e9a9",
-      "size": 1492886,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "letsdo-brewery-neoforge-2.1.15.jar",
       "name": "letsdo-brewery-neoforge-2.1.15",
       "side": "common",
       "isOptional": false,
       "sha1": "6803e920e04516e4059b25fe0b07e64fe339a459",
       "size": 1675265,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "letsdo-farm_and_charm-neoforge-1.1.31-sources.jar",
-      "name": "letsdo-farm_and_charm-neoforge-1.1.31-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "36efd1bdad729837c37f4266e1f668e9dbda5de4",
-      "size": 2380997,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -722,32 +672,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "letsdo-furniture-neoforge-1.1.11-sources.jar",
-      "name": "letsdo-furniture-neoforge-1.1.11-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "01f1bfa9a366fd80d5848b92109a9d4d10dbe8ea",
-      "size": 3779907,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "letsdo-furniture-neoforge-1.1.11.jar",
       "name": "letsdo-furniture-neoforge-1.1.11",
       "side": "common",
       "isOptional": false,
       "sha1": "b01553e7f8ee2b2a96c42df0f0cbd93a48127558",
       "size": 4096125,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "letsdo-herbalbrews-neoforge-1.1.4-sources.jar",
-      "name": "letsdo-herbalbrews-neoforge-1.1.4-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "01997b583254c240f1182832e24841d6dc080e81",
-      "size": 638068,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -762,32 +692,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "letsdo-meadow-neoforge-1.4.11-sources.jar",
-      "name": "letsdo-meadow-neoforge-1.4.11-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "0443211c83c9ae1fe75efa737430976ce398036a",
-      "size": 1970687,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "letsdo-meadow-neoforge-1.4.11.jar",
       "name": "letsdo-meadow-neoforge-1.4.11",
       "side": "common",
       "isOptional": false,
       "sha1": "ee0620ba093849dafce0f876b61e12a10382fac3",
       "size": 2294688,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "letsdo-vinery-neoforge-1.5.6-sources.jar",
-      "name": "letsdo-vinery-neoforge-1.5.6-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "dc9b7e65f0066713a442f556f27893044ebf1b4b",
-      "size": 1738336,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -802,16 +712,6 @@
       "manualOverride": false
     },
     {
-      "fileName": "letsdo-wildernature-neoforge-1.1.9-sources.jar",
-      "name": "letsdo-wildernature-neoforge-1.1.9-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "3f7a4d28df42a9582a82411eff19ae1167cd39f8",
-      "size": 2585998,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "letsdo-wildernature-neoforge-1.1.9.jar",
       "name": "letsdo-wildernature-neoforge-1.1.9",
       "side": "common",
@@ -820,16 +720,6 @@
       "size": 3271028,
       "detectedBy": "modrinth",
       "manualOverride": false
-    },
-    {
-      "fileName": "letsdocompat-neoforge-2.3.1-sources.jar",
-      "name": "letsdocompat-neoforge-2.3.1-sources",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "9068e76e3b1ea8d767a01cced67a500fb77d4e9e",
-      "size": 4231,
-      "detectedBy": "manual",
-      "manualOverride": true
     },
     {
       "fileName": "letsdocompat-neoforge-2.3.1.jar",
