@@ -1,0 +1,1485 @@
+{
+  "profileName": "WitchTale",
+  "minecraftVersion": "1.21.1",
+  "loader": "NeoForge",
+  "updatedAtUtc": "2026-12-09T22:34:04.4872554+00:00",
+  "counts": {
+    "total": 147,
+    "common": 133,
+    "client": 9,
+    "server": 2,
+    "optional": 3
+  },
+  "mods": [
+    {
+      "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "name": "entityculling-neoforge-1.12.3-mc1.21.1",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+      "size": 1526850,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "figura-0.1.6\u002B1.21.1-neoforge-mc.jar",
+      "name": "figura-0.1.6\u002B1.21.1-neoforge-mc",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "8405ee52683307711961db8623201240f240f82e",
+      "size": 2253181,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "figura-unchained-1.9.6\u002Bmc1.21.1\u002Bneoforge\u002Bfigura0.1.6.jar",
+      "name": "figura-unchained-1.9.6\u002Bmc1.21.1\u002Bneoforge\u002Bfigura0.1.6",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "eda7fc74ad3e93211deb260f716d57bf0d4a22e2",
+      "size": 80261,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "handson_vanilla-neoforge-1.21.1-1.2.8.jar",
+      "name": "handson_vanilla-neoforge-1.21.1-1.2.8",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "6532cd1f5f9de585e17565a694aa53ec1782ba4b",
+      "size": 676336,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "iris-neoforge-1.8.14-beta.1\u002Bmc1.21.1.jar",
+      "name": "iris-neoforge-1.8.14-beta.1\u002Bmc1.21.1",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "size": 2540723,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "moreculling-neoforge-1.21.1-1.0.11.jar",
+      "name": "moreculling-neoforge-1.21.1-1.0.11",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
+      "size": 337255,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1-dev-shadow.jar",
+      "name": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1-dev-shadow",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "ec9d5555064fcfec8ccd5d66d7e07c00a02b7a5e",
+      "size": 480551,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1.jar",
+      "name": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
+      "size": 483383,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "sodium-neoforge-0.8.15\u002Bmc1.21.1.jar",
+      "name": "sodium-neoforge-0.8.15\u002Bmc1.21.1",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+      "size": 1298426,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "additionaladditions-neoforge-10.0.6.jar",
+      "name": "additionaladditions-neoforge-10.0.6",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "d3d421f8c6589dc2ee6c5d1f0db8adfa83cd3c75",
+      "size": 4352379,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "addonslib-neoforge-1.21.1-1.14.jar",
+      "name": "addonslib-neoforge-1.21.1-1.14",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "9f4eae06f0b713ed73cfcae03c668fb5b289e020",
+      "size": 131893,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "another_furniture-neoforge-4.0.3.jar",
+      "name": "another_furniture-neoforge-4.0.3",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "36e2b147d86c31262bf8f7c571aeea683d71173d",
+      "size": 2422436,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "arcanetrims-1.0.0.jar",
+      "name": "arcanetrims-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b881dd589f5597dd2f582223a9fdb8a79cea7073",
+      "size": 12439,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "archers-neoforge-3.1.3\u002B1.21.1.jar",
+      "name": "archers-neoforge-3.1.3\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "75164980b2e88b5a1f1fffb7fdcffb51d2f7d8a4",
+      "size": 903289,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "architectury-13.0.12-neoforge.jar",
+      "name": "architectury-13.0.12-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "size": 584731,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "armor_model_api-neoforge-1.1.0\u002B1.21.1.jar",
+      "name": "armor_model_api-neoforge-1.1.0\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "616a2e4578b4b41af2752459fd12b970fa4809c6",
+      "size": 91856,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "atlas_api-1.21.1-1.2.0.jar",
+      "name": "atlas_api-1.21.1-1.2.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "79487e97bd6dbbd6cfbdbcd4fbf1a7ac34fb8998",
+      "size": 28419,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "backpacked-neoforge-1.21.1-3.0.5.jar",
+      "name": "backpacked-neoforge-1.21.1-3.0.5",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "5c610383fc803d62825a2111e16ea01680bf25d9",
+      "size": 1282359,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "backpacked-shells-1.0.1.jar",
+      "name": "backpacked-shells-1.0.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b0f86dab13807ebff19ab081e8bf76c9945803bf",
+      "size": 19098,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "backpacked-world-of-color-3.0.3.jar",
+      "name": "backpacked-world-of-color-3.0.3",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "4c96e24c452b28eb9f4cbe9e45f27b588d48cc08",
+      "size": 59054,
+      "detectedBy": "manual",
+      "manualOverride": true
+    },
+    {
+      "fileName": "bards_rpg-neoforge-1.2.2-1.21.1.jar",
+      "name": "bards_rpg-neoforge-1.2.2-1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "4ab96b75a2e439bf4137967bed74855cc6bb24c8",
+      "size": 9708670,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "beautify-neoforge-1.21.1-2.0.2.jar",
+      "name": "beautify-neoforge-1.21.1-2.0.2",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "936dc981f243c4606376ba7d6f03798e0b5a6871",
+      "size": 932199,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "berserker_rpg-neoforge-3.2.1-1.21.1.jar",
+      "name": "berserker_rpg-neoforge-3.2.1-1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "edfba930c853c4b6ee234a62ef14ce0dcc8743e6",
+      "size": 626797,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "better_nether_portals-1.21.1-1.0.0.jar",
+      "name": "better_nether_portals-1.21.1-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "612678365204a5f3933a1bded602a7c60e7cd4fd",
+      "size": 28226,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+      "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "294ae397c011980623bf155f9dfce82bb81865a0",
+      "size": 22338156,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "blueprint-1.21.1-8.1.0.jar",
+      "name": "blueprint-1.21.1-8.1.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "980070b8bba4c0ddbeb1c665e48d9d74841ab35a",
+      "size": 1198111,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "bookshelfinspector-neoforge-2.4\u002B1.21.1.jar",
+      "name": "bookshelfinspector-neoforge-2.4\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "c83e6193a97f3c920d06bb28ac6eb30158eae11b",
+      "size": 410198,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "bundle-api-neoforge-1.1.0.jar",
+      "name": "bundle-api-neoforge-1.1.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "49ea32e2872c9738363eb76a97ce0553bd2ff756",
+      "size": 64124,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "campfire_creations-1.0.1-for-neoforge-1.21.1.jar",
+      "name": "campfire_creations-1.0.1-for-neoforge-1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e8532e4814a982c9ebffcacc5793d30f48e826fb",
+      "size": 107604,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "cinematiczoom-tix-2.0.0.jar",
+      "name": "cinematiczoom-tix-2.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef",
+      "size": 23187,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "cloth-config-15.0.140-neoforge.jar",
+      "name": "cloth-config-15.0.140-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+      "size": 1163890,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "configurable-3.5.3\u002B1.21.1-neoforge.jar",
+      "name": "configurable-3.5.3\u002B1.21.1-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "694e68c671dacf418c8ed7ab543f62c80fdd0f95",
+      "size": 159048,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "connector-2.0.0-beta.17\u002B1.21.1-full.jar",
+      "name": "connector-2.0.0-beta.17\u002B1.21.1-full",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "15e652d3628b1bcb644b93576fcab154496f770a",
+      "size": 4573244,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "copycats-3.0.11\u002Bmc.1.21.1-neoforge.jar",
+      "name": "copycats-3.0.11\u002Bmc.1.21.1-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+      "size": 1805121,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+      "name": "Corgilib-NeoForge-1.21.1-5.0.0.10",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "78a1b2f0b4e2b816aeffb0e6a2cc0062aa343e46",
+      "size": 309788,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "create-1.21.1-6.0.10.jar",
+      "name": "create-1.21.1-6.0.10",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+      "size": 19123767,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "croaks-2.0.0-neoforge-1.21.1.jar",
+      "name": "croaks-2.0.0-neoforge-1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "1ea85c5e175c0b574bee9b3d7a53bb49240f518d",
+      "size": 6859416,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "curios-neoforge-9.6.1\u002B1.21.1.jar",
+      "name": "curios-neoforge-9.6.1\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+      "size": 411934,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "dap-ur-homie-1.21.1-neoforge-3.1.1.jar",
+      "name": "dap-ur-homie-1.21.1-neoforge-3.1.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b59118fe160c66ae147b68eac447e073d556c9ce",
+      "size": 9482295,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
+      "name": "diegesis-neoforge-1.21.1-1.0.0-beta.22",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "8a200afdbbe2415c93ab0424e7f8c46d2ae8738c",
+      "size": 1433711,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "diolib-neoforge-1.21-9.7.38.jar",
+      "name": "diolib-neoforge-1.21-9.7.38",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "8d4144baf56d98c299a3e7ab07f252d866f4f3a6",
+      "size": 156591,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "dio_extended_resources-1.1.1.jar",
+      "name": "dio_extended_resources-1.1.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "f60c9987d111d05c957db41826a5480bb20ac644",
+      "size": 63454,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "dio_nether_ore-1.1.0.jar",
+      "name": "dio_nether_ore-1.1.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "aec3b5ffeb2c5d2b74ca35de662c538ff9678fbf",
+      "size": 106602,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "emi-1.1.24\u002B1.21.1\u002Bneoforge.jar",
+      "name": "emi-1.1.24\u002B1.21.1\u002Bneoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
+      "size": 1111538,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "FarmersDelight-1.21.1-1.3.4.jar",
+      "name": "FarmersDelight-1.21.1-1.3.4",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+      "size": 3160490,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "ferritecore-7.0.3-neoforge.jar",
+      "name": "ferritecore-7.0.3-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+      "size": 121559,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "forcemaster_rpg-neoforge-3.2.1-1.21.1.jar",
+      "name": "forcemaster_rpg-neoforge-3.2.1-1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "509c7cd8f5e9992539866c9131e3eebc79c2199b",
+      "size": 677070,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "forgified-fabric-api-0.116.15\u002B2.3.6\u002B1.21.1.jar",
+      "name": "forgified-fabric-api-0.116.15\u002B2.3.6\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11",
+      "size": 5612888,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "framework-neoforge-1.21.1-0.13.11.jar",
+      "name": "framework-neoforge-1.21.1-0.13.11",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
+      "size": 387334,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "name": "geckolib-neoforge-1.21.1-4.9.6",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "size": 639024,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "name": "GlitchCore-neoforge-1.21.1-2.1.0.2",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e3d4bb80a06f619be989ab529d0cd4e33e076943",
+      "size": 90717,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "handson_delight-neoforge-1.21.1-1.9.0.jar",
+      "name": "handson_delight-neoforge-1.21.1-1.9.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "3555e851f2d06494ad8ab37c732c094fdbb4fbf3",
+      "size": 2156444,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "handson_fishing-neoforge-1.21.1-1.1.1.jar",
+      "name": "handson_fishing-neoforge-1.21.1-1.1.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "bb659cf3d1266db93d434895130d73de9ccbf44e",
+      "size": 1278988,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "ice_caves_backport-neoforge-0.1.11.1\u002B1.21.1.jar",
+      "name": "ice_caves_backport-neoforge-0.1.11.1\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "aa9170e9564c95997689e9fdcbb09f0db1235efa",
+      "size": 8319563,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "incantation-0.10.6\u002B1.21.1-neoforge.jar",
+      "name": "incantation-0.10.6\u002B1.21.1-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "71b8ff1e19218409be8b54b5d970c7d7f92bb776",
+      "size": 26109807,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "irons_jewelry-1.21.1-2.0.2.jar",
+      "name": "irons_jewelry-1.21.1-2.0.2",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2f8d934d04111037dcf3fe7b04c96aec892da744",
+      "size": 731614,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "irons_lib-1.21.1-2.4.0.jar",
+      "name": "irons_lib-1.21.1-2.4.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "de1eda4fd210ac622ef8df8e3245366ca0da5491",
+      "size": 490515,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "irons_spellbooks-1.21.1-3.16.4.jar",
+      "name": "irons_spellbooks-1.21.1-3.16.4",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+      "size": 13900016,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "jinxedlib-neoforge-1.21.1-1.0.4.jar",
+      "name": "jinxedlib-neoforge-1.21.1-1.0.4",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "4fcb38e30b7654cf94bdf7b4e1511ed860c31aae",
+      "size": 69628,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "kitchenprojectiles-1.0.11\u002Bmc1.21.1\u002Bneoforge.jar",
+      "name": "kitchenprojectiles-1.0.11\u002Bmc1.21.1\u002Bneoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "727a8ec3409254152b5e98dbe7ba798988728cf6",
+      "size": 52832,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-bakery-neoforge-2.1.12-sources.jar",
+      "name": "letsdo-bakery-neoforge-2.1.12-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "121c07e44473c73c1d2edfd35efeda2899462297",
+      "size": 879944,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-bakery-neoforge-2.1.12.jar",
+      "name": "letsdo-bakery-neoforge-2.1.12",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "6eb1920c3d5ee018a344a0fa8595768cd2314078",
+      "size": 1087926,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-beachparty-neoforge-2.1.5-sources.jar",
+      "name": "letsdo-beachparty-neoforge-2.1.5-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "689ae90f2a8fbd563f22a8ff849b54a04e97ee2a",
+      "size": 7504543,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-beachparty-neoforge-2.1.5.jar",
+      "name": "letsdo-beachparty-neoforge-2.1.5",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "0e8dc7b367ad5d886ad3ac8978773d39d54b7514",
+      "size": 7766490,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-bloomingnature-neoforge-1.1.14-sources.jar",
+      "name": "letsdo-bloomingnature-neoforge-1.1.14-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "4724159cee5efdf10c7834e1b4b713494ed81c5c",
+      "size": 3113345,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-bloomingnature-neoforge-1.1.14.jar",
+      "name": "letsdo-bloomingnature-neoforge-1.1.14",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2eac2f05f8c249e3efee149770b6c87187dc70c5",
+      "size": 3396103,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-brewery-neoforge-2.1.15-sources.jar",
+      "name": "letsdo-brewery-neoforge-2.1.15-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "bd97ca908079242986ddf399cc1d60e79f07e9a9",
+      "size": 1492886,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-brewery-neoforge-2.1.15.jar",
+      "name": "letsdo-brewery-neoforge-2.1.15",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "6803e920e04516e4059b25fe0b07e64fe339a459",
+      "size": 1675265,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-farm_and_charm-neoforge-1.1.31-sources.jar",
+      "name": "letsdo-farm_and_charm-neoforge-1.1.31-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "36efd1bdad729837c37f4266e1f668e9dbda5de4",
+      "size": 2380997,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "name": "letsdo-farm_and_charm-neoforge-1.1.31",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "8538f45d72eb7d17107b06561eced5e6fee238a8",
+      "size": 2881634,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-foundation-neoforge-1.1.0.jar",
+      "name": "letsdo-foundation-neoforge-1.1.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "48ee531fe6830bfb715d3de3ae64686e570cf034",
+      "size": 784047,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-furniture-neoforge-1.1.11-sources.jar",
+      "name": "letsdo-furniture-neoforge-1.1.11-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "01f1bfa9a366fd80d5848b92109a9d4d10dbe8ea",
+      "size": 3779907,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-furniture-neoforge-1.1.11.jar",
+      "name": "letsdo-furniture-neoforge-1.1.11",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b01553e7f8ee2b2a96c42df0f0cbd93a48127558",
+      "size": 4096125,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-herbalbrews-neoforge-1.1.4-sources.jar",
+      "name": "letsdo-herbalbrews-neoforge-1.1.4-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "01997b583254c240f1182832e24841d6dc080e81",
+      "size": 638068,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "name": "letsdo-herbalbrews-neoforge-1.1.4",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "22cddc92a7bca8d9816de608355a8329566e44cb",
+      "size": 760078,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-meadow-neoforge-1.4.11-sources.jar",
+      "name": "letsdo-meadow-neoforge-1.4.11-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "0443211c83c9ae1fe75efa737430976ce398036a",
+      "size": 1970687,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-meadow-neoforge-1.4.11.jar",
+      "name": "letsdo-meadow-neoforge-1.4.11",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "ee0620ba093849dafce0f876b61e12a10382fac3",
+      "size": 2294688,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-vinery-neoforge-1.5.6-sources.jar",
+      "name": "letsdo-vinery-neoforge-1.5.6-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "dc9b7e65f0066713a442f556f27893044ebf1b4b",
+      "size": 1738336,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-vinery-neoforge-1.5.6.jar",
+      "name": "letsdo-vinery-neoforge-1.5.6",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2e2866ba9abdfff57509b291b76567054e1d5065",
+      "size": 2570708,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-wildernature-neoforge-1.1.9-sources.jar",
+      "name": "letsdo-wildernature-neoforge-1.1.9-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "3f7a4d28df42a9582a82411eff19ae1167cd39f8",
+      "size": 2585998,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdo-wildernature-neoforge-1.1.9.jar",
+      "name": "letsdo-wildernature-neoforge-1.1.9",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "7b04156119db8d21a18bc98e4c38297ace35ccb2",
+      "size": 3271028,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "letsdocompat-neoforge-2.3.1-sources.jar",
+      "name": "letsdocompat-neoforge-2.3.1-sources",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "9068e76e3b1ea8d767a01cced67a500fb77d4e9e",
+      "size": 4231,
+      "detectedBy": "manual",
+      "manualOverride": true
+    },
+    {
+      "fileName": "letsdocompat-neoforge-2.3.1.jar",
+      "name": "letsdocompat-neoforge-2.3.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "5bc9d88a18793a808ecce9bab0218995c1b9f5c3",
+      "size": 28635,
+      "detectedBy": "manual",
+      "manualOverride": true
+    },
+    {
+      "fileName": "lithium-neoforge-0.15.4\u002Bmc1.21.1.jar",
+      "name": "lithium-neoforge-0.15.4\u002Bmc1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
+      "size": 774220,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "manual_labour-1.21.1-2.7.0.jar",
+      "name": "manual_labour-1.21.1-2.7.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "3295fa191a6a043e924c5c6a5ecc8fb16be0cb22",
+      "size": 2400703,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcd_d_nether-neoforge-1.21.1-1.3.3.jar",
+      "name": "mcd_d_nether-neoforge-1.21.1-1.3.3",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "1b11f31154aa9ab09b8083cade621fec57dfea7d",
+      "size": 1192485,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+      "name": "mcw-bridges-3.1.2-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "71ece28129789a2123cf07e79938f488d8675bb2",
+      "size": 661387,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+      "name": "mcw-doors-1.1.5-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "c127904f23db1a641dd9e065ec51c5c177cb4cd7",
+      "size": 1190404,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+      "name": "mcw-holidays-1.1.2-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "fbe2d2239fdab916120357ca3c45f582ca34f71d",
+      "size": 1012915,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+      "name": "mcw-lights-1.1.5-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "13c1107caf26b2c60d8626b3658b26cc7f634b38",
+      "size": 525744,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+      "name": "mcw-mcwfences-1.2.1-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b5580c3fc521ed8bf4db3e407bd590efc317f74d",
+      "size": 673871,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+      "name": "mcw-mcwstairs-1.0.2-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "1ee43d693c821efc955a74e551f94372af90a140",
+      "size": 529082,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+      "name": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
+      "size": 1261268,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+      "name": "mcw-paintings-1.1.0-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "7e637b44624da6a3b7cd6cfd26324c3f116d4da6",
+      "size": 179058,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+      "name": "mcw-roofs-2.3.2-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "05806ff152fab56f7c1b4b215d772ea73611283d",
+      "size": 1784829,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
+      "name": "mcw-trapdoors-1.1.5-mc1.21.1neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "1f8b59e31f889f53b6296b42ee09d447e7e56620",
+      "size": 572870,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "modernfix-neoforge-5.28.0\u002Bmc1.21.1.jar",
+      "name": "modernfix-neoforge-5.28.0\u002Bmc1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+      "size": 643128,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "mrpg-lib-neoforge-2.8.4\u002B1.21.1.jar",
+      "name": "mrpg-lib-neoforge-2.8.4\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2b54a029df1a7f4a20e4e66c5e7e115761ff93e6",
+      "size": 2477840,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "neruina-3.3.5\u002B1.21.1-neoforge.jar",
+      "name": "neruina-3.3.5\u002B1.21.1-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "f8556c45619b21b95741f340b0eaea48f26b4a6b",
+      "size": 852856,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Nether-Descent-NeoForge-1.0.14-mc1.21.1.jar",
+      "name": "Nether-Descent-NeoForge-1.0.14-mc1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "cd79b881a918b88a141d1fd99ce47a1d7ebe6e9e",
+      "size": 10968905,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar",
+      "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "634fb85dd22dea5d2d5dc358ffc776ccc4a581a7",
+      "size": 176815,
+      "detectedBy": "manual",
+      "manualOverride": true
+    },
+    {
+      "fileName": "origins-1.11.10.3.jar",
+      "name": "origins-1.11.10.3",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "64141837abe0e57c56fd8dfc011e44d83c4a41fe",
+      "size": 1362941,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "name": "packetfixer-3.3.1-1.20.5-1.21.X-merged",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "a8bb6e25807682e72c23bf4065f3cd5f6373ece3",
+      "size": 46623,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "paladins-neoforge-3.1.3\u002B1.21.1.jar",
+      "name": "paladins-neoforge-3.1.3\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "0491f4e5c30c15c1aba0a82055ea60ff3b9805e1",
+      "size": 3115770,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "penchant-0.3.13\u002Bconnector\u002Bmc1.21.1.jar",
+      "name": "penchant-0.3.13\u002Bconnector\u002Bmc1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "f4a6d035e153d5b8f19ee82c7d3e3f9ffb34a220",
+      "size": 587528,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Platform-neoforge-1.21.1-1.4.2.jar",
+      "name": "Platform-neoforge-1.21.1-1.4.2",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "38947983b65b08bffdcbbc347949a7bc5c6426e1",
+      "size": 550771,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "player-animation-lib-forge-2.0.4\u002B1.21.1.jar",
+      "name": "player-animation-lib-forge-2.0.4\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+      "size": 203149,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "PlayerAnimationLibNeoforge-1.1.6\u002Bmc.1.21.1.jar",
+      "name": "PlayerAnimationLibNeoforge-1.1.6\u002Bmc.1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+      "size": 1156673,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Puberty-neoforge-1.21.1-1.5.jar",
+      "name": "Puberty-neoforge-1.21.1-1.5",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "faa6bb4882bf2717b7858af5a43fcdb02984e034",
+      "size": 830922,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "ranged_weapon_api-neoforge-3.0.0\u002B1.21.1.jar",
+      "name": "ranged_weapon_api-neoforge-3.0.0\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "74a47fd693e7eb45d9fc0fe8e9058c5d02e610b2",
+      "size": 163099,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "name": "rechiseled-1.2.6-neoforge-mc1.21",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "a7ca83d2f99520233bfa9ce769a157fe05201639",
+      "size": 11526036,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "name": "Ribbits-1.21.1-NeoForge-4.1.6",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "22dfd6a52d31bcab58b93c2d4a637ae1b2a01895",
+      "size": 2215572,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "rogues-neoforge-3.1.3\u002B1.21.1.jar",
+      "name": "rogues-neoforge-3.1.3\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "3d1071bc13298dba6142b7c39395e9bb73cca100",
+      "size": 1751945,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "roomfortwo-neoforge-1.21.1-0.3.1.jar",
+      "name": "roomfortwo-neoforge-1.21.1-0.3.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "a991c346fad9b7048a183cef6c6ecaae60a8e8b7",
+      "size": 63625,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "runes-neoforge-1.3.2\u002B1.21.1.jar",
+      "name": "runes-neoforge-1.3.2\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "9eb165234592574db6d57cc6deb6d252f822e53e",
+      "size": 329875,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "ScalableLux-0.1.0.1\u002Bneoforge.1cb1e91-all.jar",
+      "name": "ScalableLux-0.1.0.1\u002Bneoforge.1cb1e91-all",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "d087823f3aec9e1ba5d8ec9b2888c35f95c06d4e",
+      "size": 176443,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+      "name": "SereneSeasons-neoforge-1.21.1-10.1.0.9",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "6b98eb4e64344bb8aba424187ed08bf04e59dccf",
+      "size": 163020,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "smallships-neoforge-1.21.1-2.0.2.jar",
+      "name": "smallships-neoforge-1.21.1-2.0.2",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "4d5235f78d94a0feddb58d27546350ca3c999f1e",
+      "size": 2815793,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "spells_gone_wrong-1.21.1-2.0.1.jar",
+      "name": "spells_gone_wrong-1.21.1-2.0.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "c6f7b9b197f3cb2970360447227a768bda5c6462",
+      "size": 87853,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "spell_engine-neoforge-1.10.9\u002B1.21.1.jar",
+      "name": "spell_engine-neoforge-1.10.9\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "f0523fed97f6d9a2cbad86a76ae68d02edae702d",
+      "size": 4629624,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "spell_power-neoforge-1.6.0\u002B1.21.1.jar",
+      "name": "spell_power-neoforge-1.6.0\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "29a1f6bf29db1868b3b22f3a8cf287b26a429ab2",
+      "size": 222955,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+      "name": "supplementaries-1.21.1-4.1.4-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
+      "size": 13944698,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "name": "TerraBlender-neoforge-1.21.1-4.1.0.8",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "744394d979b422be560babf9df7a6800ede9ac5b",
+      "size": 120365,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar",
+      "name": "tiny_takeover_backport-neoforge-1.21.1-1.8.3",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "a0bff1662e503b8526262261688b9abc808f8676",
+      "size": 2252763,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "unraveling_spells-1.21.1-1.3.0b.jar",
+      "name": "unraveling_spells-1.21.1-1.3.0b",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "c005a527ff1b16b9bb6eb0f235972167b70d675e",
+      "size": 517661,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "name": "VanillaBackport-neoforge-1.21.1-1.2.2",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "12871e5330f8b33df7740a975047fc9a584d0387",
+      "size": 63870495,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "vb-compat-2.4-1.21.1.jar",
+      "name": "vb-compat-2.4-1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e4f65f924b623c7b3fddb89a81351acdb7686372",
+      "size": 66141,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "voicechat-neoforge-1.21.1-2.6.23.jar",
+      "name": "voicechat-neoforge-1.21.1-2.6.23",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e089e5e0499b59f870a0bf91d331e33f25feb0da",
+      "size": 4921425,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
+      "name": "wandering_ribbit-1.21.1-neoforge-4.1.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "ef3c04ccf5291dea85de27730b08091a19b587a3",
+      "size": 227644,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wizards-neoforge-3.1.3\u002B1.21.1.jar",
+      "name": "wizards-neoforge-3.1.3\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "be5513169318245e03a21a6e769ce347a4669bf4",
+      "size": 4519814,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtchat-1.0.0.jar",
+      "name": "wtchat-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "bd985191cb61cdccb600fa255fe120682b36d152",
+      "size": 242897,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtcore-1.0.0.jar",
+      "name": "wtcore-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2f703bfc2bfebfafe6b3fd930214c718367fcf60",
+      "size": 226014,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtorigins-1.0.0.jar",
+      "name": "wtorigins-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e20b79f88bfd4e1fee0d1ecf03091ad7ee7342a3",
+      "size": 35587,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtpack-1.0.0.jar",
+      "name": "wtpack-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "917dff12212faa9ef7a85e8fd21fdccc93ba7708",
+      "size": 1212741,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtsatchel-1.0.0.jar",
+      "name": "wtsatchel-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "aeaa3d1345e8367e8857324525fc91969dc5e896",
+      "size": 71064,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtskins-1.0.0.jar",
+      "name": "wtskins-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "d75de91a9d0f52c1a575e480c6961d6b2836d148",
+      "size": 128351,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtsouls-1.0.0.jar",
+      "name": "wtsouls-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2da94f3a0f859f67b0c100dbfbe112f608492cf9",
+      "size": 254219,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtspellscompat-1.0.0.jar",
+      "name": "wtspellscompat-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "ddcdefa966c56d2e3dfd0423faa620ab1f30d63d",
+      "size": 83815,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtumbrella-1.0.0.jar",
+      "name": "wtumbrella-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "422a80a3d096efdf688f35d718a9f5d5779589e0",
+      "size": 24142,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtvillagers-1.0.0.jar",
+      "name": "wtvillagers-1.0.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b065cdda587361ff0fdb7ac56a4a3074e791a812",
+      "size": 347082,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "yet_another_config_lib_v3-3.8.2\u002B1.21.1-neoforge.jar",
+      "name": "yet_another_config_lib_v3-3.8.2\u002B1.21.1-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+      "size": 1118651,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "name": "YungsApi-1.21.1-NeoForge-5.1.9",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+      "size": 413763,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge.jar",
+      "name": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge",
+      "side": "server",
+      "isOptional": false,
+      "sha1": "1fde0edab4b1111a5a38fd8667296260b714081d",
+      "size": 380936,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "structure_pool_api-neoforge-1.2.1\u002B1.21.1.jar",
+      "name": "structure_pool_api-neoforge-1.2.1\u002B1.21.1",
+      "side": "server",
+      "isOptional": false,
+      "sha1": "5150191b29de8462705e5aa715c2554a5744dc7b",
+      "size": 140459,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "ArmoredArms-v1.1.1-1.21.1-neoforge-release.jar",
+      "name": "ArmoredArms-v1.1.1-1.21.1-neoforge-release",
+      "side": "client",
+      "isOptional": true,
+      "sha1": "b33644a58557260409466c112ded9b7448219707",
+      "size": 349022,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "purescale-normal-neoforge-mc1.21.1-1.3.5.jar",
+      "name": "purescale-normal-neoforge-mc1.21.1-1.3.5",
+      "side": "client",
+      "isOptional": true,
+      "sha1": "3ec3764171a28b8b65a8efa3effeb8e3a88a9426",
+      "size": 381071,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Axiom-6.2.0-for-MC1.21.1.jar",
+      "name": "Axiom-6.2.0-for-MC1.21.1",
+      "side": "common",
+      "isOptional": true,
+      "sha1": "84b64d89e999de3c6dd71cb8a73ea80a46224caf",
+      "size": 46466296,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    }
+  ]
+}
