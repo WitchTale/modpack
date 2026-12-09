@@ -2,10 +2,10 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-09T22:41:33.6736894+00:00",
+  "updatedAtUtc": "2026-12-09T22:45:17.172055+00:00",
   "counts": {
-    "total": 138,
-    "common": 124,
+    "total": 139,
+    "common": 125,
     "client": 9,
     "server": 2,
     "optional": 3
@@ -1118,6 +1118,16 @@
       "isOptional": false,
       "sha1": "29a1f6bf29db1868b3b22f3a8cf287b26a429ab2",
       "size": 222955,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "name": "supermartijn642configlib-1.1.8-neoforge-mc1.21",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574",
+      "size": 207514,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
