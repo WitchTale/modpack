@@ -2,10 +2,10 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-09T22:34:04.4872554+00:00",
+  "updatedAtUtc": "2026-12-09T22:38:17.1454638+00:00",
   "counts": {
-    "total": 147,
-    "common": 133,
+    "total": 149,
+    "common": 135,
     "client": 9,
     "server": 2,
     "optional": 3
@@ -982,6 +982,16 @@
       "manualOverride": false
     },
     {
+      "fileName": "moonlight-1.21.1-3.9.3-neoforge.jar",
+      "name": "moonlight-1.21.1-3.9.3-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244",
+      "size": 2394264,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
       "fileName": "mrpg-lib-neoforge-2.8.4\u002B1.21.1.jar",
       "name": "mrpg-lib-neoforge-2.8.4\u002B1.21.1",
       "side": "common",
@@ -1218,6 +1228,16 @@
       "isOptional": false,
       "sha1": "29a1f6bf29db1868b3b22f3a8cf287b26a429ab2",
       "size": 222955,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+      "name": "supermartijn642corelib-1.1.27-neoforge-mc1.21",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
+      "size": 593897,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
