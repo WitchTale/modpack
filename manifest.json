@@ -2,11 +2,11 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-09T22:45:17.172055+00:00",
+  "updatedAtUtc": "2026-12-09T22:48:48.5763396+00:00",
   "counts": {
     "total": 139,
-    "common": 125,
-    "client": 9,
+    "common": 124,
+    "client": 10,
     "server": 2,
     "optional": 3
   },
@@ -70,6 +70,16 @@
       "size": 337255,
       "detectedBy": "modrinth",
       "manualOverride": false
+    },
+    {
+      "fileName": "Puberty-neoforge-1.21.1-1.5.jar",
+      "name": "Puberty-neoforge-1.21.1-1.5",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "faa6bb4882bf2717b7858af5a43fcdb02984e034",
+      "size": 830922,
+      "detectedBy": "manual",
+      "manualOverride": true
     },
     {
       "fileName": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1-dev-shadow.jar",
@@ -989,16 +999,6 @@
       "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
       "size": 1156673,
       "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "Puberty-neoforge-1.21.1-1.5.jar",
-      "name": "Puberty-neoforge-1.21.1-1.5",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "faa6bb4882bf2717b7858af5a43fcdb02984e034",
-      "size": 830922,
-      "detectedBy": "default",
       "manualOverride": false
     },
     {
