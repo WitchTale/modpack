@@ -2,10 +2,10 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T19:20:39.99696+00:00",
+  "updatedAtUtc": "2026-12-10T20:58:37.61698+00:00",
   "counts": {
-    "total": 143,
-    "common": 129,
+    "total": 144,
+    "common": 130,
     "client": 11,
     "server": 0,
     "optional": 3
@@ -1352,12 +1352,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtsouls-1.0.0.jar",
-      "name": "wtsouls-1.0.0",
+      "fileName": "wtsouls-1.1.0.jar",
+      "name": "wtsouls-1.1.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "2da94f3a0f859f67b0c100dbfbe112f608492cf9",
-      "size": 254219,
+      "sha1": "c5ed43eae3dae9ddca0790652ba5e2d63f2f8c3d",
+      "size": 257581,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1382,12 +1382,22 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtvillagers-1.0.0.jar",
-      "name": "wtvillagers-1.0.0",
+      "fileName": "wtvanilla-1.0.0.jar",
+      "name": "wtvanilla-1.0.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "b065cdda587361ff0fdb7ac56a4a3074e791a812",
-      "size": 347082,
+      "sha1": "5d6e0143b4be319acb970380f88cce43b29bccae",
+      "size": 306418,
+      "detectedBy": "default",
+      "manualOverride": false
+    },
+    {
+      "fileName": "wtvillagers-1.1.0.jar",
+      "name": "wtvillagers-1.1.0",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "5548ab39a9ef137a39f946f86dbc656c4dfd92f3",
+      "size": 384322,
       "detectedBy": "default",
       "manualOverride": false
     },
