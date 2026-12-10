@@ -2,12 +2,12 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T00:41:07.9983653+00:00",
+  "updatedAtUtc": "2026-12-10T00:51:50.1405984+00:00",
   "counts": {
     "total": 139,
-    "common": 124,
+    "common": 125,
     "client": 11,
-    "server": 1,
+    "server": 0,
     "optional": 3
   },
   "mods": [
@@ -1082,6 +1082,16 @@
       "manualOverride": false
     },
     {
+      "fileName": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge.jar",
+      "name": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "1fde0edab4b1111a5a38fd8667296260b714081d",
+      "size": 380936,
+      "detectedBy": "manual",
+      "manualOverride": true
+    },
+    {
       "fileName": "smallships-neoforge-1.21.1-2.0.2.jar",
       "name": "smallships-neoforge-1.21.1-2.0.2",
       "side": "common",
@@ -1358,16 +1368,6 @@
       "isOptional": false,
       "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
       "size": 413763,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge.jar",
-      "name": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge",
-      "side": "server",
-      "isOptional": false,
-      "sha1": "1fde0edab4b1111a5a38fd8667296260b714081d",
-      "size": 380936,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
