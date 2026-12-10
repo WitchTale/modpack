@@ -2,12 +2,12 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T00:51:50.1405984+00:00",
+  "updatedAtUtc": "2026-12-10T09:02:03.064517+00:00",
   "counts": {
-    "total": 139,
+    "total": 140,
     "common": 125,
     "client": 11,
-    "server": 0,
+    "server": 1,
     "optional": 3
   },
   "mods": [
@@ -1266,8 +1266,8 @@
       "name": "wtcore-1.0.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "2f703bfc2bfebfafe6b3fd930214c718367fcf60",
-      "size": 226014,
+      "sha1": "02dbf43bcc4a31ee39b3b440aadeec203e7ca08e",
+      "size": 226019,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1306,8 +1306,8 @@
       "name": "wtskins-1.0.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "d75de91a9d0f52c1a575e480c6961d6b2836d148",
-      "size": 128351,
+      "sha1": "9a596a81dd4add816fb1978b69d7c8dabe62c342",
+      "size": 149013,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1326,8 +1326,8 @@
       "name": "wtspellscompat-1.0.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "ddcdefa966c56d2e3dfd0423faa620ab1f30d63d",
-      "size": 83815,
+      "sha1": "223456e93d846be9dbc058b901436a8b2af20fbe",
+      "size": 84809,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1370,6 +1370,16 @@
       "size": 413763,
       "detectedBy": "modrinth",
       "manualOverride": false
+    },
+    {
+      "fileName": "Axiom-6.2.0-for-MC1.21.1.jar",
+      "name": "Axiom-6.2.0-for-MC1.21.1",
+      "side": "server",
+      "isOptional": false,
+      "sha1": "84b64d89e999de3c6dd71cb8a73ea80a46224caf",
+      "size": 46466296,
+      "detectedBy": "manual",
+      "manualOverride": true
     },
     {
       "fileName": "ArmoredArms-v1.1.1-1.21.1-neoforge-release.jar",
