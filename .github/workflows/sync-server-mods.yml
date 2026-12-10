@@ -1,12 +1,6 @@
 name: Sync Server Mods to BisectHosting (SFTP)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'mods/common/**'
-      - 'mods/server/**'
-      - 'manifest.json'
   workflow_dispatch:
     inputs:
       dry_run:

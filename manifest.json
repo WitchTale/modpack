@@ -2,15 +2,25 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T09:40:37.81801+00:00",
+  "updatedAtUtc": "2026-12-10T18:41:13.60920\u002B00:00",
   "counts": {
-    "total": 139,
-    "common": 126,
+    "total": 143,
+    "common": 129,
     "client": 11,
     "server": 0,
-    "optional": 2
+    "optional": 3
   },
   "mods": [
+    {
+      "fileName": "antique-atlas-3.1.2\u002B1.21.jar",
+      "name": "antique-atlas-3.1.2\u002B1.21",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72",
+      "size": 891461,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
     {
       "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "name": "entityculling-neoforge-1.12.3-mc1.21.1",
@@ -82,22 +92,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "Puberty-neoforge-1.21.1-1.5.jar",
-      "name": "Puberty-neoforge-1.21.1-1.5",
+      "fileName": "punchy-3.2c-neoforge-1.21.1.jar",
+      "name": "punchy-3.2c-neoforge-1.21.1",
       "side": "client",
       "isOptional": false,
-      "sha1": "faa6bb4882bf2717b7858af5a43fcdb02984e034",
-      "size": 830922,
-      "detectedBy": "manual",
-      "manualOverride": true
-    },
-    {
-      "fileName": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1-dev-shadow.jar",
-      "name": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1-dev-shadow",
-      "side": "client",
-      "isOptional": false,
-      "sha1": "ec9d5555064fcfec8ccd5d66d7e07c00a02b7a5e",
-      "size": 480551,
+      "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+      "size": 4196618,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -272,6 +272,16 @@
       "manualOverride": false
     },
     {
+      "fileName": "bettercombat-neoforge-2.4.0\u002B1.21.1.jar",
+      "name": "bettercombat-neoforge-2.4.0\u002B1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
+      "size": 1045389,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
       "fileName": "better_nether_portals-1.21.1-1.0.0.jar",
       "name": "better_nether_portals-1.21.1-1.0.0",
       "side": "common",
@@ -432,6 +442,16 @@
       "manualOverride": false
     },
     {
+      "fileName": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
+      "name": "Data_Anchor-neoforge-1.21.1-2.0.0.18",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "cb04d2f1ecbe5ecbca3b1ea4d7a6cc1fa74e3aee",
+      "size": 119264,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
       "fileName": "diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
       "name": "diegesis-neoforge-1.21.1-1.0.0-beta.22",
       "side": "common",
@@ -478,6 +498,16 @@
       "isOptional": false,
       "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
       "size": 1111538,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Enhanced-Celestials-NeoForge-1.21.1-6.0.2.6.jar",
+      "name": "Enhanced-Celestials-NeoForge-1.21.1-6.0.2.6",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "fa59a7bb69e3973980f525083897a2d5d74fea10",
+      "size": 1538905,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -642,22 +672,22 @@
       "manualOverride": false
     },
     {
+      "fileName": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "name": "kubejs-neoforge-2101.7.2-build.381",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "b282ba250cdd247f319c016df02ff9e600caadb1",
+      "size": 2295092,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
       "fileName": "letsdo-bakery-neoforge-2.1.12.jar",
       "name": "letsdo-bakery-neoforge-2.1.12",
       "side": "common",
       "isOptional": false,
       "sha1": "6eb1920c3d5ee018a344a0fa8595768cd2314078",
       "size": 1087926,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "letsdo-beachparty-neoforge-2.1.5.jar",
-      "name": "letsdo-beachparty-neoforge-2.1.5",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "0e8dc7b367ad5d886ad3ac8978773d39d54b7514",
-      "size": 7766490,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -798,16 +828,6 @@
       "isOptional": false,
       "sha1": "c127904f23db1a641dd9e065ec51c5c177cb4cd7",
       "size": 1190404,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
-      "name": "mcw-holidays-1.1.2-mc1.21.1neoforge",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "fbe2d2239fdab916120357ca3c45f582ca34f71d",
-      "size": 1012915,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -972,16 +992,6 @@
       "manualOverride": false
     },
     {
-      "fileName": "penchant-0.3.13\u002Bconnector\u002Bmc1.21.1.jar",
-      "name": "penchant-0.3.13\u002Bconnector\u002Bmc1.21.1",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "f4a6d035e153d5b8f19ee82c7d3e3f9ffb34a220",
-      "size": 587528,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "Platform-neoforge-1.21.1-1.4.2.jar",
       "name": "Platform-neoforge-1.21.1-1.4.2",
       "side": "common",
@@ -1028,6 +1038,16 @@
       "isOptional": false,
       "sha1": "a7ca83d2f99520233bfa9ce769a157fe05201639",
       "size": 11526036,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "rhino-2101.2.8-build.91.jar",
+      "name": "rhino-2101.2.8-build.91",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "56eab1d464ed0811c64040c64bd047df5cbc3aad",
+      "size": 980936,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -1182,6 +1202,16 @@
       "manualOverride": false
     },
     {
+      "fileName": "surveyor-1.1.2\u002B1.21.jar",
+      "name": "surveyor-1.1.2\u002B1.21",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "979447efc95f7a4caf6da244a6cb50b1d24c1109",
+      "size": 585958,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
       "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
       "name": "TerraBlender-neoforge-1.21.1-4.1.0.8",
       "side": "common",
@@ -1286,8 +1316,8 @@
       "name": "wtorigins-1.0.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "e20b79f88bfd4e1fee0d1ecf03091ad7ee7342a3",
-      "size": 35587,
+      "sha1": "24e6f6372646fe10c24408e4ea601737d944e566",
+      "size": 146435,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1390,6 +1420,16 @@
       "size": 349022,
       "detectedBy": "modrinth",
       "manualOverride": false
+    },
+    {
+      "fileName": "Puberty-neoforge-1.21.1-1.5.jar",
+      "name": "Puberty-neoforge-1.21.1-1.5",
+      "side": "client",
+      "isOptional": true,
+      "sha1": "faa6bb4882bf2717b7858af5a43fcdb02984e034",
+      "size": 830922,
+      "detectedBy": "manual",
+      "manualOverride": true
     },
     {
       "fileName": "purescale-normal-neoforge-mc1.21.1-1.3.5.jar",
