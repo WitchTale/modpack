@@ -2,7 +2,7 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T09:02:03.064517+00:00",
+  "updatedAtUtc": "2026-12-10T09:08:29.8007925+00:00",
   "counts": {
     "total": 140,
     "common": 125,
@@ -1372,12 +1372,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "Axiom-6.2.0-for-MC1.21.1.jar",
-      "name": "Axiom-6.2.0-for-MC1.21.1",
+      "fileName": "Axiom-6.1.5-for-MC1.21.1-bm.jar",
+      "name": "Axiom-6.1.5-for-MC1.21.1-bm",
       "side": "server",
       "isOptional": false,
-      "sha1": "84b64d89e999de3c6dd71cb8a73ea80a46224caf",
-      "size": 46466296,
+      "sha1": "03790c6bbae246b5b8e6625a04b76bb4b486e7c7",
+      "size": 47071018,
       "detectedBy": "manual",
       "manualOverride": true
     },
