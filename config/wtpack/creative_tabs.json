@@ -1,0 +1,174 @@
+{
+  "_readme": [
+    "WT Pack - единый файл настройки креатив-меню сборки. Перезапуск игры применяет изменения.",
+    "tab   - id вкладки (например create:base) либо \"*\" - применить ко всем вкладкам.",
+    "mode  - \"remove\": убрать перечисленное. \"keep_only\": оставить ТОЛЬКО перечисленное (нужен конкретный tab).",
+    "items - id предметов; работает подстановка *, например \"*_blinds\" = любые жалюзи из любого мода.",
+    "Предметы только скрываются из меню - рецепты, механики и уже поставленные блоки продолжают работать.",
+    "dumpTabs: true -> при запуске выгрузит список всех вкладок и их содержимого в config/wtpack/tab-dump.txt",
+    "logRemovals: true -> напишет в лог каждое удаление (удобно проверить, что правило сработало).",
+    "removeUnobtainableRecipes: true -> убирает рецепты предметов, которых не осталось ни в одной вкладке"
+  ],
+  "logRemovals": false,
+  "dumpTabs": false,
+  "removeUnobtainableRecipes": true,
+  "rules": [
+    {
+      "comment": "Additional Additions — карманный проигрыватель, светящаяся палочка, гаечный ключ, барометр, тонированная лампа",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "additionaladditions:pocket_jukebox",
+        "additionaladditions:glow_stick",
+        "additionaladditions:wrench",
+        "additionaladditions:barometer",
+        "additionaladditions:tinted_redstone_lamp"
+      ]
+    },
+    {
+      "comment": "Beautify - лампочка, бамбуковая лампа, верёвка",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "beautify:lamp_light_bulb",
+        "beautify:lamp_bamboo",
+        "beautify:rope"
+      ]
+    },
+    {
+      "comment": "Все жалюзи: Beautify, Macaw's Windows и варианты Every Compat. louvered_shutter — это тоже 'жалюзи' в русском переводе Macaw's",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "*_blinds",
+        "*_louvered_shutter"
+      ]
+    },
+    {
+      "comment": "Let's Do Meadow — камера, фотографии и рамка для фото",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "meadow:camera",
+        "meadow:photo",
+        "meadow:photo_frame"
+      ]
+    },
+    {
+      "comment": "Let's Do Furniture — мусор, касса, пар, граммофон, флаги, аквариумы из металла",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "furniture:bin",
+        "furniture:trash_bag",
+        "furniture:cash_register",
+        "furniture:steam_pipe",
+        "furniture:steam_vent",
+        "furniture:gramophone",
+        "furniture:cphs_pride",
+        "furniture:letsdo_theme",
+        "furniture:copper_fish_tank",
+        "furniture:iron_fish_tank"
+      ]
+    },
+    {
+      "comment": "Macaw's Lights — потолочные светильники и вентиляторы, цветные лампы, настенные и лавовая лампы, садовые фонари (бумажные лампы и уличные фонари остаются)",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "mcwlights:*_ceiling_light",
+        "mcwlights:*_ceiling_fan_light",
+        "mcwlights:black_lamp",
+        "mcwlights:blue_lamp",
+        "mcwlights:brown_lamp",
+        "mcwlights:cyan_lamp",
+        "mcwlights:gray_lamp",
+        "mcwlights:green_lamp",
+        "mcwlights:light_blue_lamp",
+        "mcwlights:light_gray_lamp",
+        "mcwlights:lime_lamp",
+        "mcwlights:magenta_lamp",
+        "mcwlights:orange_lamp",
+        "mcwlights:pink_lamp",
+        "mcwlights:purple_lamp",
+        "mcwlights:red_lamp",
+        "mcwlights:white_lamp",
+        "mcwlights:yellow_lamp",
+        "mcwlights:wall_lamp",
+        "mcwlights:square_wall_lamp",
+        "mcwlights:lava_lamp",
+        "mcwlights:redstone_lamp_slab",
+        "mcwlights:*garden_light"
+      ]
+    },
+    {
+      "comment": "Macaw's Windows — металлические окна и одностороннее стекло",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "mcwwindows:metal_window",
+        "mcwwindows:metal_window2",
+        "mcwwindows:metal_pane_window",
+        "mcwwindows:metal_four_window",
+        "mcwwindows:one_way_glass",
+        "mcwwindows:one_way_glass_pane"
+      ]
+    },
+    {
+      "comment": "Macaw's Doors — гаражные, металлические, магазинные, стеклянные раздвижные и современные двери",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "mcwdoors:garage_*_door",
+        "mcwdoors:garage_remote",
+        "mcwdoors:metal_door",
+        "mcwdoors:metal_hospital_door",
+        "mcwdoors:metal_reinforced_door",
+        "mcwdoors:metal_warning_door",
+        "mcwdoors:metal_windowed_door",
+        "mcwdoors:store_door",
+        "mcwdoors:sliding_glass_door",
+        "mcwdoors:*_modern_door"
+      ]
+    },
+    {
+      "comment": "Macaw's Trapdoors — металлические люки",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "mcwtrpdoors:metal_trapdoor",
+        "mcwtrpdoors:metal_full_trapdoor",
+        "mcwtrpdoors:metal_warning_trapdoor"
+      ]
+    },
+    {
+      "comment": "Macaw's Fences — современные стены, проволочные и сетчатые металлические заборы",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "mcwfences:modern_*_wall",
+        "mcwfences:*_wired_fence",
+        "mcwfences:mesh_metal_fence",
+        "mcwfences:mesh_metal_fence_gate",
+        "mcwfences:expanded_mesh_metal_fence"
+      ]
+    },
+    {
+      "comment": "Macaw's Bridges — стеклянные и железнодорожные мосты (деревянные, верёвочные и каменные остаются)",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "mcwbridges:glass_bridge*",
+        "mcwbridges:*_rail_bridge*"
+      ]
+    },
+    {
+      "comment": "Another Furniture — сервисный звонок",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "another_furniture:service_bell"
+      ]
+    }
+  ]
+}
