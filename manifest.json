@@ -2,10 +2,10 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T00:40:38.4803921+00:00",
+  "updatedAtUtc": "2026-12-10T00:41:07.9983653+00:00",
   "counts": {
-    "total": 140,
-    "common": 125,
+    "total": 139,
+    "common": 124,
     "client": 11,
     "server": 1,
     "optional": 3
@@ -648,16 +648,6 @@
       "isOptional": false,
       "sha1": "0e8dc7b367ad5d886ad3ac8978773d39d54b7514",
       "size": 7766490,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "letsdo-bloomingnature-neoforge-1.1.14.jar",
-      "name": "letsdo-bloomingnature-neoforge-1.1.14",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "2eac2f05f8c249e3efee149770b6c87187dc70c5",
-      "size": 3396103,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
