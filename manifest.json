@@ -2,13 +2,13 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T09:34:20.496464+00:00",
+  "updatedAtUtc": "2026-12-10T09:34:50.695612+00:00",
   "counts": {
-    "total": 140,
-    "common": 125,
+    "total": 139,
+    "common": 126,
     "client": 11,
-    "server": 1,
-    "optional": 3
+    "server": 0,
+    "optional": 2
   },
   "mods": [
     {
@@ -200,6 +200,16 @@
       "size": 28419,
       "detectedBy": "modrinth",
       "manualOverride": false
+    },
+    {
+      "fileName": "Axiom-6.1.5-for-MC1.21.1-bm.jar",
+      "name": "Axiom-6.1.5-for-MC1.21.1-bm",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "03790c6bbae246b5b8e6625a04b76bb4b486e7c7",
+      "size": 47071018,
+      "detectedBy": "manual",
+      "manualOverride": true
     },
     {
       "fileName": "backpacked-neoforge-1.21.1-3.0.5.jar",
@@ -1372,16 +1382,6 @@
       "manualOverride": false
     },
     {
-      "fileName": "Axiom-6.1.5-for-MC1.21.1-bm.jar",
-      "name": "Axiom-6.1.5-for-MC1.21.1-bm",
-      "side": "server",
-      "isOptional": false,
-      "sha1": "03790c6bbae246b5b8e6625a04b76bb4b486e7c7",
-      "size": 47071018,
-      "detectedBy": "manual",
-      "manualOverride": true
-    },
-    {
       "fileName": "ArmoredArms-v1.1.1-1.21.1-neoforge-release.jar",
       "name": "ArmoredArms-v1.1.1-1.21.1-neoforge-release",
       "side": "client",
@@ -1398,16 +1398,6 @@
       "isOptional": true,
       "sha1": "3ec3764171a28b8b65a8efa3effeb8e3a88a9426",
       "size": 381071,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
-      "fileName": "Axiom-6.1.5-for-MC1.21.1.jar",
-      "name": "Axiom-6.1.5-for-MC1.21.1",
-      "side": "common",
-      "isOptional": true,
-      "sha1": "450919d97afac784962376364ebb19f13fa90343",
-      "size": 47182465,
       "detectedBy": "modrinth",
       "manualOverride": false
     }
