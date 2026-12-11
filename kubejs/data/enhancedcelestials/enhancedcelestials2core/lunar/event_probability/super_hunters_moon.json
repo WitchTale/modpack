@@ -1,0 +1,25 @@
+{
+  "lunar_event": "enhancedcelestials:super_hunters_moon",
+  "dimensions": {
+    "minecraft:overworld": {
+      "priority": 1,
+      "spawn_requirements": {
+        "weight": 5,
+        "rules": [
+          {
+            "type": "enhancedcelestials2core:min_nights_between",
+            "settings": {
+              "min_nights": 20
+            }
+          },
+          {
+            "type": "enhancedcelestials2core:valid_moon_phase",
+            "settings": {
+              "valid_moon_phases": [0]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
