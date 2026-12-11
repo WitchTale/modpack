@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:slime_ball",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_shard",
+    "minecraft:ender_pearl",
+    "minecraft:gunpowder",
+    "minecraft:phantom_membrane",
+    "minecraft:spider_eye",
+    "minecraft:ink_sac",
+    "minecraft:arrow",
+    "minecraft:bone",
+    "minecraft:string",
+    "minecraft:rotten_flesh",
+    "minecraft:blaze_rod",
+    "minecraft:ghast_tear",
+    "minecraft:magma_cream",
+    { "id": "#c:dusts", "required": false },
+    { "id": "#c:gems", "required": false },
+    { "id": "#c:nuggets", "required": false },
+    { "id": "#c:ingots", "required": false }
+  ]
+}

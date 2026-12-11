@@ -1,0 +1,15 @@
+{
+  "type": "enhancedcelestials2core:block_item_drop",
+  "settings": {
+    "settings": {
+      "drop_enhancer": [
+        {
+          "minimum_count": 1,
+          "multipliers": {
+            "#enhancedcelestials:miners_moon_ores": 4.0
+          }
+        }
+      ]
+    }
+  }
+}

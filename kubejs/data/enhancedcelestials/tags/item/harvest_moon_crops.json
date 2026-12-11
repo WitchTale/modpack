@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#enhancedcelestials2defaultlunarevents:harvest_moon_crops", "required": false }
+  ]
+}

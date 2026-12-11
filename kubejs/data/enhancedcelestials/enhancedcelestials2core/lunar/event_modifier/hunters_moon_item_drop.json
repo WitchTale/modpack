@@ -1,0 +1,22 @@
+{
+  "type": "enhancedcelestials2core:entity_drop",
+  "settings": {
+    "drops": [
+      {
+        "condition": {
+          "type": "corgilib:any"
+        },
+        "drop_settings": {
+          "drop_enhancer": [
+            {
+              "minimum_count": 1,
+              "multipliers": {
+                "#enhancedcelestials:hunters_moon_drops": 2.0
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
