@@ -2,7 +2,7 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-11T07:40:00.00000+00:00",
+  "updatedAtUtc": "2026-12-11T10:22:09.42333+00:00",
   "counts": {
     "total": 144,
     "common": 130,
@@ -12,8 +12,8 @@
   },
   "mods": [
     {
-      "fileName": "antique-atlas-3.1.2\u002B1.21.jar",
-      "name": "antique-atlas-3.1.2\u002B1.21",
+      "fileName": "antique-atlas-3.1.2+1.21.jar",
+      "name": "antique-atlas-3.1.2+1.21",
       "side": "client",
       "isOptional": false,
       "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72",
@@ -32,8 +32,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "figura-0.1.6\u002B1.21.1-neoforge-mc.jar",
-      "name": "figura-0.1.6\u002B1.21.1-neoforge-mc",
+      "fileName": "figura-0.1.6+1.21.1-neoforge-mc.jar",
+      "name": "figura-0.1.6+1.21.1-neoforge-mc",
       "side": "client",
       "isOptional": false,
       "sha1": "8405ee52683307711961db8623201240f240f82e",
@@ -42,8 +42,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "figura-unchained-1.9.6\u002Bmc1.21.1\u002Bneoforge\u002Bfigura0.1.6.jar",
-      "name": "figura-unchained-1.9.6\u002Bmc1.21.1\u002Bneoforge\u002Bfigura0.1.6",
+      "fileName": "figura-unchained-1.9.6+mc1.21.1+neoforge+figura0.1.6.jar",
+      "name": "figura-unchained-1.9.6+mc1.21.1+neoforge+figura0.1.6",
       "side": "client",
       "isOptional": false,
       "sha1": "eda7fc74ad3e93211deb260f716d57bf0d4a22e2",
@@ -72,8 +72,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "iris-neoforge-1.8.14-beta.1\u002Bmc1.21.1.jar",
-      "name": "iris-neoforge-1.8.14-beta.1\u002Bmc1.21.1",
+      "fileName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1",
       "side": "client",
       "isOptional": false,
       "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
@@ -102,8 +102,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1.jar",
-      "name": "sodium-extra-neoforge-0.9.7\u002Bmc1.21.1",
+      "fileName": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+      "name": "sodium-extra-neoforge-0.9.7+mc1.21.1",
       "side": "client",
       "isOptional": false,
       "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
@@ -112,8 +112,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "sodium-neoforge-0.8.15\u002Bmc1.21.1.jar",
-      "name": "sodium-neoforge-0.8.15\u002Bmc1.21.1",
+      "fileName": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "name": "sodium-neoforge-0.8.15+mc1.21.1",
       "side": "client",
       "isOptional": false,
       "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
@@ -162,8 +162,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "archers-neoforge-3.1.3\u002B1.21.1.jar",
-      "name": "archers-neoforge-3.1.3\u002B1.21.1",
+      "fileName": "archers-neoforge-3.1.3+1.21.1.jar",
+      "name": "archers-neoforge-3.1.3+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "75164980b2e88b5a1f1fffb7fdcffb51d2f7d8a4",
@@ -182,8 +182,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "armor_model_api-neoforge-1.1.0\u002B1.21.1.jar",
-      "name": "armor_model_api-neoforge-1.1.0\u002B1.21.1",
+      "fileName": "armor_model_api-neoforge-1.1.0+1.21.1.jar",
+      "name": "armor_model_api-neoforge-1.1.0+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "616a2e4578b4b41af2752459fd12b970fa4809c6",
@@ -272,8 +272,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "bettercombat-neoforge-2.4.0\u002B1.21.1.jar",
-      "name": "bettercombat-neoforge-2.4.0\u002B1.21.1",
+      "fileName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "name": "bettercombat-neoforge-2.4.0+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
@@ -312,8 +312,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "bookshelfinspector-neoforge-2.4\u002B1.21.1.jar",
-      "name": "bookshelfinspector-neoforge-2.4\u002B1.21.1",
+      "fileName": "bookshelfinspector-neoforge-2.4+1.21.1.jar",
+      "name": "bookshelfinspector-neoforge-2.4+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "c83e6193a97f3c920d06bb28ac6eb30158eae11b",
@@ -362,8 +362,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "configurable-3.5.3\u002B1.21.1-neoforge.jar",
-      "name": "configurable-3.5.3\u002B1.21.1-neoforge",
+      "fileName": "configurable-3.5.3+1.21.1-neoforge.jar",
+      "name": "configurable-3.5.3+1.21.1-neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "694e68c671dacf418c8ed7ab543f62c80fdd0f95",
@@ -372,8 +372,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "connector-2.0.0-beta.17\u002B1.21.1-full.jar",
-      "name": "connector-2.0.0-beta.17\u002B1.21.1-full",
+      "fileName": "connector-2.0.0-beta.17+1.21.1-full.jar",
+      "name": "connector-2.0.0-beta.17+1.21.1-full",
       "side": "common",
       "isOptional": false,
       "sha1": "15e652d3628b1bcb644b93576fcab154496f770a",
@@ -382,8 +382,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "copycats-3.0.11\u002Bmc.1.21.1-neoforge.jar",
-      "name": "copycats-3.0.11\u002Bmc.1.21.1-neoforge",
+      "fileName": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
+      "name": "copycats-3.0.11+mc.1.21.1-neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
@@ -422,8 +422,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "curios-neoforge-9.6.1\u002B1.21.1.jar",
-      "name": "curios-neoforge-9.6.1\u002B1.21.1",
+      "fileName": "curios-neoforge-9.6.1+1.21.1.jar",
+      "name": "curios-neoforge-9.6.1+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
@@ -492,8 +492,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "emi-1.1.24\u002B1.21.1\u002Bneoforge.jar",
-      "name": "emi-1.1.24\u002B1.21.1\u002Bneoforge",
+      "fileName": "emi-1.1.24+1.21.1+neoforge.jar",
+      "name": "emi-1.1.24+1.21.1+neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
@@ -542,8 +542,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "forgified-fabric-api-0.116.15\u002B2.3.6\u002B1.21.1.jar",
-      "name": "forgified-fabric-api-0.116.15\u002B2.3.6\u002B1.21.1",
+      "fileName": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "name": "forgified-fabric-api-0.116.15+2.3.6+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11",
@@ -602,8 +602,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "ice_caves_backport-neoforge-0.1.11.1\u002B1.21.1.jar",
-      "name": "ice_caves_backport-neoforge-0.1.11.1\u002B1.21.1",
+      "fileName": "ice_caves_backport-neoforge-0.1.11.1+1.21.1.jar",
+      "name": "ice_caves_backport-neoforge-0.1.11.1+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "aa9170e9564c95997689e9fdcbb09f0db1235efa",
@@ -612,8 +612,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "incantation-0.10.6\u002B1.21.1-neoforge.jar",
-      "name": "incantation-0.10.6\u002B1.21.1-neoforge",
+      "fileName": "incantation-0.10.6+1.21.1-neoforge.jar",
+      "name": "incantation-0.10.6+1.21.1-neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "71b8ff1e19218409be8b54b5d970c7d7f92bb776",
@@ -662,8 +662,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "kitchenprojectiles-1.0.11\u002Bmc1.21.1\u002Bneoforge.jar",
-      "name": "kitchenprojectiles-1.0.11\u002Bmc1.21.1\u002Bneoforge",
+      "fileName": "kitchenprojectiles-1.0.11+mc1.21.1+neoforge.jar",
+      "name": "kitchenprojectiles-1.0.11+mc1.21.1+neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "727a8ec3409254152b5e98dbe7ba798988728cf6",
@@ -782,8 +782,8 @@
       "manualOverride": true
     },
     {
-      "fileName": "lithium-neoforge-0.15.4\u002Bmc1.21.1.jar",
-      "name": "lithium-neoforge-0.15.4\u002Bmc1.21.1",
+      "fileName": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "name": "lithium-neoforge-0.15.4+mc1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
@@ -902,8 +902,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "modernfix-neoforge-5.28.0\u002Bmc1.21.1.jar",
-      "name": "modernfix-neoforge-5.28.0\u002Bmc1.21.1",
+      "fileName": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "name": "modernfix-neoforge-5.28.0+mc1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
@@ -922,8 +922,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "mrpg-lib-neoforge-2.8.4\u002B1.21.1.jar",
-      "name": "mrpg-lib-neoforge-2.8.4\u002B1.21.1",
+      "fileName": "mrpg-lib-neoforge-2.8.4+1.21.1.jar",
+      "name": "mrpg-lib-neoforge-2.8.4+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "2b54a029df1a7f4a20e4e66c5e7e115761ff93e6",
@@ -932,8 +932,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "neruina-3.3.5\u002B1.21.1-neoforge.jar",
-      "name": "neruina-3.3.5\u002B1.21.1-neoforge",
+      "fileName": "neruina-3.3.5+1.21.1-neoforge.jar",
+      "name": "neruina-3.3.5+1.21.1-neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "f8556c45619b21b95741f340b0eaea48f26b4a6b",
@@ -982,8 +982,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "paladins-neoforge-3.1.3\u002B1.21.1.jar",
-      "name": "paladins-neoforge-3.1.3\u002B1.21.1",
+      "fileName": "paladins-neoforge-3.1.3+1.21.1.jar",
+      "name": "paladins-neoforge-3.1.3+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "0491f4e5c30c15c1aba0a82055ea60ff3b9805e1",
@@ -1002,8 +1002,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "player-animation-lib-forge-2.0.4\u002B1.21.1.jar",
-      "name": "player-animation-lib-forge-2.0.4\u002B1.21.1",
+      "fileName": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "name": "player-animation-lib-forge-2.0.4+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
@@ -1012,8 +1012,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "PlayerAnimationLibNeoforge-1.1.6\u002Bmc.1.21.1.jar",
-      "name": "PlayerAnimationLibNeoforge-1.1.6\u002Bmc.1.21.1",
+      "fileName": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+      "name": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
@@ -1022,8 +1022,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "ranged_weapon_api-neoforge-3.0.0\u002B1.21.1.jar",
-      "name": "ranged_weapon_api-neoforge-3.0.0\u002B1.21.1",
+      "fileName": "ranged_weapon_api-neoforge-3.0.0+1.21.1.jar",
+      "name": "ranged_weapon_api-neoforge-3.0.0+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "74a47fd693e7eb45d9fc0fe8e9058c5d02e610b2",
@@ -1062,8 +1062,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "rogues-neoforge-3.1.3\u002B1.21.1.jar",
-      "name": "rogues-neoforge-3.1.3\u002B1.21.1",
+      "fileName": "rogues-neoforge-3.1.3+1.21.1.jar",
+      "name": "rogues-neoforge-3.1.3+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "3d1071bc13298dba6142b7c39395e9bb73cca100",
@@ -1082,8 +1082,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "runes-neoforge-1.3.2\u002B1.21.1.jar",
-      "name": "runes-neoforge-1.3.2\u002B1.21.1",
+      "fileName": "runes-neoforge-1.3.2+1.21.1.jar",
+      "name": "runes-neoforge-1.3.2+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "9eb165234592574db6d57cc6deb6d252f822e53e",
@@ -1092,8 +1092,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "ScalableLux-0.1.0.1\u002Bneoforge.1cb1e91-all.jar",
-      "name": "ScalableLux-0.1.0.1\u002Bneoforge.1cb1e91-all",
+      "fileName": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar",
+      "name": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all",
       "side": "common",
       "isOptional": false,
       "sha1": "d087823f3aec9e1ba5d8ec9b2888c35f95c06d4e",
@@ -1112,8 +1112,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge.jar",
-      "name": "slabbed-0.6.13-alpha\u002B1.21.1-neoforge",
+      "fileName": "slabbed-0.6.13-alpha+1.21.1-neoforge.jar",
+      "name": "slabbed-0.6.13-alpha+1.21.1-neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "1fde0edab4b1111a5a38fd8667296260b714081d",
@@ -1142,8 +1142,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "spell_engine-neoforge-1.10.9\u002B1.21.1.jar",
-      "name": "spell_engine-neoforge-1.10.9\u002B1.21.1",
+      "fileName": "spell_engine-neoforge-1.10.9+1.21.1.jar",
+      "name": "spell_engine-neoforge-1.10.9+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "f0523fed97f6d9a2cbad86a76ae68d02edae702d",
@@ -1152,8 +1152,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "spell_power-neoforge-1.6.0\u002B1.21.1.jar",
-      "name": "spell_power-neoforge-1.6.0\u002B1.21.1",
+      "fileName": "spell_power-neoforge-1.6.0+1.21.1.jar",
+      "name": "spell_power-neoforge-1.6.0+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "29a1f6bf29db1868b3b22f3a8cf287b26a429ab2",
@@ -1162,8 +1162,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "structure_pool_api-neoforge-1.2.1\u002B1.21.1.jar",
-      "name": "structure_pool_api-neoforge-1.2.1\u002B1.21.1",
+      "fileName": "structure_pool_api-neoforge-1.2.1+1.21.1.jar",
+      "name": "structure_pool_api-neoforge-1.2.1+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "5150191b29de8462705e5aa715c2554a5744dc7b",
@@ -1202,8 +1202,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "surveyor-1.1.2\u002B1.21.jar",
-      "name": "surveyor-1.1.2\u002B1.21",
+      "fileName": "surveyor-1.1.2+1.21.jar",
+      "name": "surveyor-1.1.2+1.21",
       "side": "common",
       "isOptional": false,
       "sha1": "979447efc95f7a4caf6da244a6cb50b1d24c1109",
@@ -1282,8 +1282,8 @@
       "manualOverride": false
     },
     {
-      "fileName": "wizards-neoforge-3.1.3\u002B1.21.1.jar",
-      "name": "wizards-neoforge-3.1.3\u002B1.21.1",
+      "fileName": "wizards-neoforge-3.1.3+1.21.1.jar",
+      "name": "wizards-neoforge-3.1.3+1.21.1",
       "side": "common",
       "isOptional": false,
       "sha1": "be5513169318245e03a21a6e769ce347a4669bf4",
@@ -1382,28 +1382,28 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtvanilla-1.2.0.jar",
-      "name": "wtvanilla-1.2.0",
+      "fileName": "wtvanilla-1.3.0.jar",
+      "name": "wtvanilla-1.3.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "59829ba25d443f2d79364bc550498942920261a1",
-      "size": 321918,
+      "sha1": "82ee03df313b77f239557e321dff5dcdea8cadf9",
+      "size": 338705,
       "detectedBy": "default",
       "manualOverride": false
     },
     {
-      "fileName": "wtvillagers-1.1.0.jar",
-      "name": "wtvillagers-1.1.0",
+      "fileName": "wtvillagers-1.2.0.jar",
+      "name": "wtvillagers-1.2.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "5548ab39a9ef137a39f946f86dbc656c4dfd92f3",
-      "size": 384322,
+      "sha1": "578c4f84ad21ddb42cc423022ac9480ccadd595a",
+      "size": 374931,
       "detectedBy": "default",
       "manualOverride": false
     },
     {
-      "fileName": "yet_another_config_lib_v3-3.8.2\u002B1.21.1-neoforge.jar",
-      "name": "yet_another_config_lib_v3-3.8.2\u002B1.21.1-neoforge",
+      "fileName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge",
       "side": "common",
       "isOptional": false,
       "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
