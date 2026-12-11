@@ -2,7 +2,7 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-10T22:22:00.00000+00:00",
+  "updatedAtUtc": "2026-12-11T07:40:00.00000+00:00",
   "counts": {
     "total": 144,
     "common": 130,
@@ -1322,12 +1322,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtpack-1.1.0.jar",
-      "name": "wtpack-1.1.0",
+      "fileName": "wtpack-1.1.1.jar",
+      "name": "wtpack-1.1.1",
       "side": "common",
       "isOptional": false,
-      "sha1": "3ff3971dddc3195f858a6df803ec6e46a2af5901",
-      "size": 1227596,
+      "sha1": "537fbe36d08ca16af64c996a842fc9b74f6a5079",
+      "size": 1229065,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1352,12 +1352,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtsouls-1.1.0.jar",
-      "name": "wtsouls-1.1.0",
+      "fileName": "wtsouls-1.1.1.jar",
+      "name": "wtsouls-1.1.1",
       "side": "common",
       "isOptional": false,
-      "sha1": "c5ed43eae3dae9ddca0790652ba5e2d63f2f8c3d",
-      "size": 257581,
+      "sha1": "1d8e6440be72a5d5c4a1c676e8525824a06b7e41",
+      "size": 257662,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1382,12 +1382,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtvanilla-1.1.0.jar",
-      "name": "wtvanilla-1.1.0",
+      "fileName": "wtvanilla-1.2.0.jar",
+      "name": "wtvanilla-1.2.0",
       "side": "common",
       "isOptional": false,
-      "sha1": "0de4301f54c756abd086865558f29a25dfa6d3fe",
-      "size": 313759,
+      "sha1": "59829ba25d443f2d79364bc550498942920261a1",
+      "size": 321918,
       "detectedBy": "default",
       "manualOverride": false
     },
