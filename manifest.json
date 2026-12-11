@@ -2,11 +2,11 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAtUtc": "2026-12-11T19:02:03.87260+00:00",
+  "updatedAtUtc": "2026-12-11T19:06:48.49085+00:00",
   "counts": {
-    "total": 144,
-    "common": 130,
-    "client": 11,
+    "total": 146,
+    "common": 131,
+    "client": 12,
     "server": 0,
     "optional": 3
   },
@@ -18,6 +18,16 @@
       "isOptional": false,
       "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72",
       "size": 891461,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.4.jar",
+      "name": "Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.4",
+      "side": "client",
+      "isOptional": false,
+      "sha1": "ac202dce1b68b5ff5f0c155236a5f19b28ca998c",
+      "size": 117329,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -272,22 +282,22 @@
       "manualOverride": false
     },
     {
-      "fileName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
-      "name": "bettercombat-neoforge-2.4.0+1.21.1",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
-      "size": 1045389,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "better_nether_portals-1.21.1-1.0.0.jar",
       "name": "better_nether_portals-1.21.1-1.0.0",
       "side": "common",
       "isOptional": false,
       "sha1": "612678365204a5f3933a1bded602a7c60e7cd4fd",
       "size": 28226,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "name": "bettercombat-neoforge-2.4.0+1.21.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
+      "size": 1045389,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -462,16 +472,6 @@
       "manualOverride": false
     },
     {
-      "fileName": "diolib-neoforge-1.21-9.7.38.jar",
-      "name": "diolib-neoforge-1.21-9.7.38",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "8d4144baf56d98c299a3e7ab07f252d866f4f3a6",
-      "size": 156591,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "dio_extended_resources-1.1.1.jar",
       "name": "dio_extended_resources-1.1.1",
       "side": "common",
@@ -492,6 +492,16 @@
       "manualOverride": false
     },
     {
+      "fileName": "diolib-neoforge-1.21-9.7.38.jar",
+      "name": "diolib-neoforge-1.21-9.7.38",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "8d4144baf56d98c299a3e7ab07f252d866f4f3a6",
+      "size": 156591,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
       "fileName": "emi-1.1.24+1.21.1+neoforge.jar",
       "name": "emi-1.1.24+1.21.1+neoforge",
       "side": "common",
@@ -502,12 +512,22 @@
       "manualOverride": false
     },
     {
-      "fileName": "Enhanced-Celestials-NeoForge-1.21.1-6.0.2.6.jar",
-      "name": "Enhanced-Celestials-NeoForge-1.21.1-6.0.2.6",
+      "fileName": "Enhanced-Celestials-2-Core-NeoForge-1.21.1-2.0.3.4.jar",
+      "name": "Enhanced-Celestials-2-Core-NeoForge-1.21.1-2.0.3.4",
       "side": "common",
       "isOptional": false,
-      "sha1": "fa59a7bb69e3973980f525083897a2d5d74fea10",
-      "size": 1538905,
+      "sha1": "ef7dbf1d3ea2fa4fa6133c2360bba5a1b20e51b8",
+      "size": 406222,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "Enhanced-Celestials-2-Default-Lunar-Events-NeoForge-1.21.1-2.0.1.4.jar",
+      "name": "Enhanced-Celestials-2-Default-Lunar-Events-NeoForge-1.21.1-2.0.1.4",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "e765d769104829509d3d7a65566ab4b9199be3fe",
+      "size": 1512623,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -1132,16 +1152,6 @@
       "manualOverride": false
     },
     {
-      "fileName": "spells_gone_wrong-1.21.1-2.0.1.jar",
-      "name": "spells_gone_wrong-1.21.1-2.0.1",
-      "side": "common",
-      "isOptional": false,
-      "sha1": "c6f7b9b197f3cb2970360447227a768bda5c6462",
-      "size": 87853,
-      "detectedBy": "modrinth",
-      "manualOverride": false
-    },
-    {
       "fileName": "spell_engine-neoforge-1.10.9+1.21.1.jar",
       "name": "spell_engine-neoforge-1.10.9+1.21.1",
       "side": "common",
@@ -1158,6 +1168,16 @@
       "isOptional": false,
       "sha1": "29a1f6bf29db1868b3b22f3a8cf287b26a429ab2",
       "size": 222955,
+      "detectedBy": "modrinth",
+      "manualOverride": false
+    },
+    {
+      "fileName": "spells_gone_wrong-1.21.1-2.0.1.jar",
+      "name": "spells_gone_wrong-1.21.1-2.0.1",
+      "side": "common",
+      "isOptional": false,
+      "sha1": "c6f7b9b197f3cb2970360447227a768bda5c6462",
+      "size": 87853,
       "detectedBy": "modrinth",
       "manualOverride": false
     },
@@ -1312,12 +1332,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtorigins-1.1.0.jar",
-      "name": "wtorigins-1.1.0",
+      "fileName": "wtorigins-1.1.1.jar",
+      "name": "wtorigins-1.1.1",
       "side": "common",
       "isOptional": false,
-      "sha1": "ff3545e40195387488d94dbf330f424a6359c94d",
-      "size": 209573,
+      "sha1": "39bc6e41494de2a573897f89514a7a5591af19b8",
+      "size": 209661,
       "detectedBy": "default",
       "manualOverride": false
     },
@@ -1382,12 +1402,12 @@
       "manualOverride": false
     },
     {
-      "fileName": "wtvanilla-1.3.3.jar",
-      "name": "wtvanilla-1.3.3",
+      "fileName": "wtvanilla-1.3.4.jar",
+      "name": "wtvanilla-1.3.4",
       "side": "common",
       "isOptional": false,
-      "sha1": "f2fc2624c2997b93a82a796fe92f56617dc27145",
-      "size": 347259,
+      "sha1": "5e1d05f034ac52c744828b4f8d2bc81c790220b1",
+      "size": 347365,
       "detectedBy": "default",
       "manualOverride": false
     },
