@@ -2,7 +2,7 @@
     "profileName":  "WitchTale",
     "minecraftVersion":  "1.21.1",
     "loader":  "NeoForge",
-    "updatedAt":  "2026-12-11T21:13:36.05560+00:00",
+    "updatedAt":  "2026-12-11T21:33:24.27604+00:00",
     "counts":  {
                    "total":  150,
                    "common":  135,
@@ -880,11 +880,11 @@
                      "sha1":  "02dbf43bcc4a31ee39b3b440aadeec203e7ca08e"
                  },
                  {
-                     "name":  "wtorigins-1.1.2.jar",
+                     "name":  "wtorigins-1.1.3.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtorigins-1.1.2.jar",
-                     "size":  214487,
-                     "sha1":  "d8d3d3a87f1cfc1f0cbca4d3fc0a5cbda6f20edf"
+                     "path":  "mods/common/wtorigins-1.1.3.jar",
+                     "size":  216510,
+                     "sha1":  "2cafaeaa1865bb373c4272b9ffc3f77cae0cfa4c"
                  },
                  {
                      "name":  "wtpack-1.1.1.jar",
@@ -929,11 +929,11 @@
                      "sha1":  "01821a56c8f4fa65d7cda580a61a9df624e305cb"
                  },
                  {
-                     "name":  "wtvanilla-1.3.5.jar",
+                     "name":  "wtvanilla-1.3.6.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtvanilla-1.3.5.jar",
-                     "size":  347037,
-                     "sha1":  "3324577e8443ecd663ef901edd965e8aefe40c37"
+                     "path":  "mods/common/wtvanilla-1.3.6.jar",
+                     "size":  347138,
+                     "sha1":  "d4fb17e8f65b86647102363ef613c455a8c7790a"
                  },
                  {
                      "name":  "wtvillagers-1.2.0.jar",
