@@ -32,8 +32,8 @@ ServerEvents.recipes(event => {
       ingredients: [{ item: entry.ore }],
       processing_time: 350,
       results: [
-        { count: 4, id: entry.nugget },
-        { chance: 0.5, count: 2, id: entry.nugget },
+        { count: 2, id: entry.nugget },
+        { chance: 0.5, count: 1, id: entry.nugget },
         { chance: 0.75, id: 'create:experience_nugget' },
         { chance: 0.125, id: 'minecraft:netherrack' },
       ],

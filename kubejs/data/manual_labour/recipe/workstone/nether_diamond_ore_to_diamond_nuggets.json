@@ -10,13 +10,13 @@
   ],
   "results": [
     {
-      "count": 4,
+      "count": 1,
       "id": "dio_extended_resources:diamond_nugget"
     },
     {
       "chance": 0.5,
       "id": "dio_extended_resources:diamond_nugget",
-      "count": 2
+      "count": 1
     }
   ]
 }

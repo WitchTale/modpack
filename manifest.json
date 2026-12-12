@@ -915,11 +915,11 @@
                      "sha1":  "7c40083323aaf0785864800616fc2905fcc0a356"
                  },
                  {
-                     "name":  "wtspellscompat-1.1.0.jar",
+                     "name":  "wtspellscompat-1.1.1.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtspellscompat-1.1.0.jar",
-                     "size":  91484,
-                     "sha1":  "219a7889eb61016b506e1f8a95f33f20885adaeb"
+                     "path":  "mods/common/wtspellscompat-1.1.1.jar",
+                     "size":  92725,
+                     "sha1":  "ae27c6d326d02280b4a8008e5f83ab280cb17eed"
                  },
                  {
                      "name":  "wtumbrella-1.1.0.jar",
@@ -929,11 +929,11 @@
                      "sha1":  "01821a56c8f4fa65d7cda580a61a9df624e305cb"
                  },
                  {
-                     "name":  "wtvanilla-1.3.8.jar",
+                     "name":  "wtvanilla-1.3.9.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtvanilla-1.3.8.jar",
-                     "size":  367738,
-                     "sha1":  "9cb5c10cccb70b2c4b1fa6c400070d0f73a2ebc7"
+                     "path":  "mods/common/wtvanilla-1.3.9.jar",
+                     "size":  381121,
+                     "sha1":  "6be3f163911bcbdcbe21c5a9e948f22608760aae"
                  },
                  {
                      "name":  "wtvillagers-1.2.1.jar",

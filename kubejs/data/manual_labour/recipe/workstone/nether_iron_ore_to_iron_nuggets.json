@@ -10,13 +10,13 @@
   ],
   "results": [
     {
-      "count": 4,
+      "count": 1,
       "id": "minecraft:iron_nugget"
     },
     {
       "chance": 0.5,
       "id": "minecraft:iron_nugget",
-      "count": 2
+      "count": 1
     }
   ]
 }

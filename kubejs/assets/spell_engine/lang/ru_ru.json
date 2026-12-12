@@ -1,0 +1,8 @@
+{
+  "curios.identifier.spell_book": "Книга умений",
+  "curios.modifiers.spell_book": "Когда надето в слоте Книги умений:",
+  "item.spell_engine.spell_book": "Книга умений",
+  "spell.tooltip.container.access.spell": "Использует умения из экипированной Книги умений",
+  "spell.tooltip.container.access.archery": "Использует навыки стрельбы из экипированной Книги умений",
+  "block.spell_engine.spell_binding.description": "Используйте это для создания и заполнения Книги умений."
+}

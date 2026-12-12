@@ -1,0 +1,6 @@
+{
+  "curios.identifier.spell_book": "Skill Book (Combat)",
+  "item.spell_engine.spell_book": "Skill Book",
+  "spell.tooltip.container.access.spell": "Uses skills from equipped Skill Book",
+  "spell.tooltip.container.access.archery": "Uses archery skills from equipped Skill Book"
+}

@@ -10,13 +10,13 @@
   ],
   "results": [
     {
-      "count": 4,
+      "count": 1,
       "id": "dio_extended_resources:lapis_nugget"
     },
     {
       "chance": 0.5,
       "id": "dio_extended_resources:lapis_nugget",
-      "count": 2
+      "count": 1
     }
   ]
 }
