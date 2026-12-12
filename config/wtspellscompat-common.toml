@@ -1,0 +1,77 @@
+[attributeBridge]
+	#Mirror spell_power:* attributes onto irons_spellbooks:* attributes
+	enabled = true
+	# Default: 20
+	# Range: 1 ~ 1200
+	syncIntervalTicks = 20
+	#ISS spell power gained per 1.0 of a spell_power school attribute
+	# Default: 0.05
+	# Range: 0.0 ~ 100.0
+	powerCoef = 0.05
+	#ISS cast_time_reduction gained per percentage point of spell_power:haste
+	# Default: 0.01
+	# Range: 0.0 ~ 100.0
+	hasteCastCoef = 0.01
+	#ISS cooldown_reduction gained per percentage point of spell_power:haste
+	# Default: 0.005
+	# Range: 0.0 ~ 100.0
+	hasteCooldownCoef = 0.005
+	#ISS spell_resist gained per 1.0 of spell_power:resistance.generic
+	# Default: 0.02
+	# Range: 0.0 ~ 100.0
+	resistCoef = 0.02
+	#Upper bound of the total irons_spellbooks:cooldown_reduction value (1.0 = none, 1.45 = 45% shorter cooldowns). Excess from gear and jewelry is cut by a transient modifier
+	# Default: 1.45
+	# Range: 1.0 ~ 2.0
+	maxCooldownReduction = 1.45
+
+[crit]
+	enabled = true
+	#Minimum damage multiplier of a spell crit
+	# Default: 1.5
+	# Range: 1.0 ~ 20.0
+	baseMultiplier = 1.5
+	#Upper bound of the crit multiplier
+	# Default: 2.15
+	# Range: 1.0 ~ 100.0
+	maxMultiplier = 2.15
+	#Multiplier on spell_power:critical_chance (attribute is in percentage points, 105 = 5%)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	chanceCoef = 1.0
+	#Multiplier on the bonus of spell_power:critical_damage above its innate 150 (attribute is in percentage points)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	damageCoef = 1.0
+	#Allow crits on ISS heals (adds extra healing)
+	heal = false
+
+[summons]
+	#Extra Spell Power points given to Wizards summons (fire hydra, frost elemental) per spell level above 1
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	levelPower = 2.0
+
+[misfire]
+	#Spells can fizzle when the caster is low on mana
+	enabled = true
+	#Mana fraction (current / max) below which a cast can misfire
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	lowManaThreshold = 0.2
+	#Misfire chance while below lowManaThreshold
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	lowManaChance = 0.15
+	#Mana fraction (current / max) below which the critical chance applies instead
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	criticalManaThreshold = 0.1
+	#Misfire chance while below criticalManaThreshold
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	criticalManaChance = 0.3
+	#Non-lethal recoil damage dealt to the caster on a misfire (never reduces health below 1)
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	recoilDamage = 2.0

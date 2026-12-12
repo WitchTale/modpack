@@ -10,6 +10,10 @@ ServerEvents.recipes(event => {
     S: 'minecraft:stone',
     B: 'minecraft:bone_meal',
   }).id('wtpack:calcite_from_stone_and_bone_meal')
+
+  // Nether Descent: сифианский стебель переплавляется в золотые самородки — бесконечный источник золота.
+  event.remove({ id: 'netherdescent:gold_nugget_from_smelting' })
+  event.remove({ id: 'netherdescent:gold_nugget_from_blasting' })
 })
 
 // Теги, унифицирующие тесто, овёс и начинки между кулинарными модами.

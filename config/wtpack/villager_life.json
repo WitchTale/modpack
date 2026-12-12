@@ -1,0 +1,42 @@
+{
+  "_readme": [
+    "WT Villagers - villager life (Stage 3 extensions).",
+    "",
+    "needsEnabled             - five needs: sleep, company, food, walking, sunlight",
+    "complaintDays            - days of neglect before the villager complains and prices rise",
+    "refusalDays              - days of neglect before the villager refuses to trade",
+    "surchargePerNeglectedDay - percent added per neglected day per need",
+    "closedAtNight            - ordinary villagers do not trade at night (wandering traders do)",
+    "diamondCosts             - diamond tools and armor also cost diamonds",
+    "professionArmor          - leather armor on villagers grows with profession level",
+    "passiveHealing           - injured fed villagers slowly heal",
+    "playerFeeding            - Shift + right click with food feeds a villager",
+    "spamInflation            - buying the same offer again and again gets pricier within a day",
+    "freeDailyPurchases       - same-offer purchases per day before the surcharge starts",
+    "spamSurchargePerPurchase - percent added per extra same-offer purchase",
+    "golemNerf                - iron golems need food and one hostile mob gives one golem",
+    "camelTransport           - carry villagers on a camel",
+    "traderExtensions         - richer wandering trader offers",
+    "stylistLeatherworker     - leatherworkers sell trimmed leather armor",
+    "naturalTraderSpawnOnly   - wandering traders spawn only on natural ground"
+  ],
+  "villagerLife": {
+    "needsEnabled": true,
+    "complaintDays": 2,
+    "refusalDays": 7,
+    "surchargePerNeglectedDay": 5,
+    "closedAtNight": true,
+    "diamondCosts": true,
+    "professionArmor": false,
+    "passiveHealing": true,
+    "playerFeeding": true,
+    "spamInflation": true,
+    "freeDailyPurchases": 2,
+    "spamSurchargePerPurchase": 5,
+    "golemNerf": true,
+    "camelTransport": true,
+    "traderExtensions": true,
+    "stylistLeatherworker": true,
+    "naturalTraderSpawnOnly": true
+  }
+}

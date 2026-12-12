@@ -2,7 +2,7 @@
     "profileName":  "WitchTale",
     "minecraftVersion":  "1.21.1",
     "loader":  "NeoForge",
-    "updatedAt":  "2026-12-12T04:42:46.67288+00:00",
+    "updatedAt":  "2026-12-12T05:42:28.04931+00:00",
     "counts":  {
                    "total":  150,
                    "common":  135,
@@ -908,18 +908,18 @@
                      "sha1":  "9a596a81dd4add816fb1978b69d7c8dabe62c342"
                  },
                  {
-                     "name":  "wtsouls-1.1.1.jar",
+                     "name":  "wtsouls-1.1.2.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtsouls-1.1.1.jar",
-                     "size":  257662,
-                     "sha1":  "1d8e6440be72a5d5c4a1c676e8525824a06b7e41"
+                     "path":  "mods/common/wtsouls-1.1.2.jar",
+                     "size":  258434,
+                     "sha1":  "7c40083323aaf0785864800616fc2905fcc0a356"
                  },
                  {
-                     "name":  "wtspellscompat-1.0.0.jar",
+                     "name":  "wtspellscompat-1.1.0.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtspellscompat-1.0.0.jar",
-                     "size":  84809,
-                     "sha1":  "223456e93d846be9dbc058b901436a8b2af20fbe"
+                     "path":  "mods/common/wtspellscompat-1.1.0.jar",
+                     "size":  91484,
+                     "sha1":  "219a7889eb61016b506e1f8a95f33f20885adaeb"
                  },
                  {
                      "name":  "wtumbrella-1.1.0.jar",
@@ -929,18 +929,18 @@
                      "sha1":  "01821a56c8f4fa65d7cda580a61a9df624e305cb"
                  },
                  {
-                     "name":  "wtvanilla-1.3.6.jar",
+                     "name":  "wtvanilla-1.3.7.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtvanilla-1.3.6.jar",
-                     "size":  347140,
-                     "sha1":  "fc808f22bb33be702866982b063af55002e3adaa"
+                     "path":  "mods/common/wtvanilla-1.3.7.jar",
+                     "size":  352003,
+                     "sha1":  "3d682897e7d98d0049be9ee90149d3944427ee48"
                  },
                  {
-                     "name":  "wtvillagers-1.2.0.jar",
+                     "name":  "wtvillagers-1.2.1.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtvillagers-1.2.0.jar",
-                     "size":  374931,
-                     "sha1":  "578c4f84ad21ddb42cc423022ac9480ccadd595a"
+                     "path":  "mods/common/wtvillagers-1.2.1.jar",
+                     "size":  377929,
+                     "sha1":  "7627a59d107cd595471363b67ad59e948a70a0e5"
                  },
                  {
                      "name":  "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
