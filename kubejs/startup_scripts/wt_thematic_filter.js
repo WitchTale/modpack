@@ -86,6 +86,10 @@ const THEMATIC_REMOVED_PATTERNS = [
 
   // Another Furniture
   'another_furniture:service_bell',
+
+  // Supplementaries (оставляем create:wrench и колчаны Archers)
+  'supplementaries:wrench',
+  'supplementaries:quiver',
 ]
 
 for (let color of MCW_COLORS) {

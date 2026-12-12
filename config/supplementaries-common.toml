@@ -197,7 +197,7 @@
 	confetti_popper = true
 
 	[tools.quiver]
-		enabled = true
+		enabled = false
 		#Allows using a quiver without being slowed down
 		use_without_slow = true
 		#Arrow stacks that can fit inside a quiver. Requires reboot
@@ -251,7 +251,7 @@
 			max_charges = 200
 
 	[tools.wrench]
-		enabled = true
+		enabled = false
 		#Allows wrenches to bypass a block interaction action prioritizing their own when on said hand
 		#Allowed Values: MAIN_HAND, OFF_HAND, BOTH, NONE
 		bypass_when_on = "MAIN_HAND"

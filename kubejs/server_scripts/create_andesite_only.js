@@ -20,7 +20,6 @@ ServerEvents.recipes(event => {
   }
   if (era === 'andesite' || era === 'copper') {
     disabledTypes.push(
-      'create:crushing',
       'create:deploying',
       'create:mechanical_crafting',
       'create:sequenced_assembly',
@@ -73,6 +72,15 @@ ServerEvents.recipes(event => {
 
   for (let recipeId of extraRemovedIds) {
     event.remove({ id: recipeId })
+  }
+
+  // В андезитовой и медной эрах механические крафтеры ещё закрыты — даём средневековый крафт дробильных колёс
+  if (era === 'andesite' || era === 'copper') {
+    event.shaped(Item.of('create:crushing_wheel', 2), ['ASA', 'SWS', 'ASA'], {
+      A: 'create:andesite_alloy',
+      S: '#c:stones',
+      W: 'create:large_cogwheel',
+    }).id('wtpack:crushing_wheel_andesite')
   }
 })
 

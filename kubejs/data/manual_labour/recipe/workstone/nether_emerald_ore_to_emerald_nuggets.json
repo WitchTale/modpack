@@ -1,0 +1,22 @@
+{
+  "type": "manual_labour:workstone",
+  "ingredients": [
+    {
+      "item": "dio_nether_ore:nether_emerald_ore"
+    },
+    {
+      "tag": "manual_labour:hammers"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "id": "dio_extended_resources:emerald_nugget"
+    },
+    {
+      "chance": 0.5,
+      "id": "dio_extended_resources:emerald_nugget",
+      "count": 2
+    }
+  ]
+}

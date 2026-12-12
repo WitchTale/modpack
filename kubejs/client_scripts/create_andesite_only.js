@@ -33,7 +33,6 @@ RecipeViewerEvents.removeCategories(event => {
   }
   if (era === 'andesite' || era === 'copper') {
     removedCategories.push(
-      'create:crushing',
       'create:deploying',
       'create:sandpaper_polishing',
       'create:mechanical_crafting',

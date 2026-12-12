@@ -1,0 +1,22 @@
+{
+  "type": "manual_labour:workstone",
+  "ingredients": [
+    {
+      "item": "dio_nether_ore:nether_iron_ore"
+    },
+    {
+      "tag": "manual_labour:hammers"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:iron_nugget",
+      "count": 2
+    }
+  ]
+}

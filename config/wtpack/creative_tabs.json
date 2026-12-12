@@ -169,6 +169,15 @@
       "items": [
         "another_furniture:service_bell"
       ]
+    },
+    {
+      "comment": "Supplementaries — гаечный ключ и колчан (оставляем create:wrench и колчаны Archers)",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "supplementaries:wrench",
+        "supplementaries:quiver"
+      ]
     }
   ]
 }
