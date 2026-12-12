@@ -929,11 +929,11 @@
                      "sha1":  "01821a56c8f4fa65d7cda580a61a9df624e305cb"
                  },
                  {
-                     "name":  "wtvanilla-1.3.11.jar",
+                     "name":  "wtvanilla-1.3.12.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtvanilla-1.3.11.jar",
-                     "size":  421927,
-                     "sha1":  "af36bbf959edf449c7db50bc46dff29d1dc6c2f4"
+                     "path":  "mods/common/wtvanilla-1.3.12.jar",
+                     "size":  424794,
+                     "sha1":  "d942324da41c4ba453bb661f84e8d761b96a311d"
                  },
                  {
                      "name":  "wtvillagers-1.2.1.jar",
