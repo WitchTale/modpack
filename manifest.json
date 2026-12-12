@@ -2,7 +2,7 @@
     "profileName":  "WitchTale",
     "minecraftVersion":  "1.21.1",
     "loader":  "NeoForge",
-    "updatedAt":  "2026-12-12T03:53:26.54360+00:00",
+    "updatedAt":  "2026-12-12T04:25:45.48756+00:00",
     "counts":  {
                    "total":  150,
                    "common":  135,
@@ -880,11 +880,11 @@
                      "sha1":  "02dbf43bcc4a31ee39b3b440aadeec203e7ca08e"
                  },
                  {
-                     "name":  "wtorigins-1.1.4.jar",
+                     "name":  "wtorigins-1.1.5.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtorigins-1.1.4.jar",
-                     "size":  219988,
-                     "sha1":  "5fa45ae4a53e72bde2f71db9ad33c0ca52e7124f"
+                     "path":  "mods/common/wtorigins-1.1.5.jar",
+                     "size":  224758,
+                     "sha1":  "fabf2c100c6aea682cf2e4a99f28a4e0cbf83f74"
                  },
                  {
                      "name":  "wtpack-1.1.1.jar",
