@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#c:crop", "required": false },
+    { "id": "#forge:crop", "required": false },
+    { "id": "#minecraft:crop", "required": false },
+    { "id": "#c:crops", "required": false },
+    { "id": "#forge:crops", "required": false },
+    { "id": "#minecraft:crops", "required": false },
+    "minecraft:wheat",
+    "minecraft:carrot",
+    "minecraft:potato",
+    "minecraft:beetroot",
+    "minecraft:nether_wart",
+    "minecraft:sweet_berries",
+    "minecraft:glow_berries",
+    "minecraft:cocoa_beans",
+    "minecraft:melon_slice",
+    "minecraft:pumpkin"
+  ]
+}

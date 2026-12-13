@@ -26,18 +26,20 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'netherdescent:gold_nugget_from_blasting' })
 
   // Адские руды dio_nether_ore в Create Crushing дают только самородки, без целых слитков/самоцветов.
-  for (let entry of DIO_NETHER_ORES) {
-    event.custom({
-      type: 'create:crushing',
-      ingredients: [{ item: entry.ore }],
-      processing_time: 350,
-      results: [
-        { count: 2, id: entry.nugget },
-        { chance: 0.5, count: 1, id: entry.nugget },
-        { chance: 0.75, id: 'create:experience_nugget' },
-        { chance: 0.125, id: 'minecraft:netherrack' },
-      ],
-    }).id(`wtpack:crushing/dio_nether_${entry.type}_ore`)
+  if (global.refreshCreateEra() !== 'none') {
+    for (let entry of DIO_NETHER_ORES) {
+      event.custom({
+        type: 'create:crushing',
+        ingredients: [{ item: entry.ore }],
+        processing_time: 350,
+        results: [
+          { count: 2, id: entry.nugget },
+          { chance: 0.5, count: 1, id: entry.nugget },
+          { chance: 0.75, id: 'create:experience_nugget' },
+          { chance: 0.125, id: 'minecraft:netherrack' },
+        ],
+      }).id(`wtpack:crushing/dio_nether_${entry.type}_ore`)
+    }
   }
 })
 

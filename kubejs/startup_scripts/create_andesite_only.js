@@ -1,9 +1,10 @@
 // Create 6.0.10 (NeoForge 1.21.1 / KubeJS 7):
-// Управляет кумулятивной прогрессией эпох Create (andesite -> copper -> brass -> trains -> all).
+// Управляет кумулятивной прогрессией эпох Create (none -> andesite -> copper -> brass -> trains -> all).
 // Активная эпоха читается из config/wtpack/eras.json (по умолчанию 'andesite').
 
-const VALID_CREATE_ERAS = ['andesite', 'copper', 'brass', 'trains', 'all']
+const VALID_CREATE_ERAS = ['none', 'andesite', 'copper', 'brass', 'trains', 'all']
 const CREATE_ERA_ORDER = {
+  none: -1,
   andesite: 0,
   copper: 1,
   brass: 2,
@@ -403,14 +404,21 @@ for (let color of CREATE_COLORS) {
 }
 
 function buildKeptCreateSet(era) {
-  let kept = new Set(CREATE_ANDESITE_ITEMS)
-  if ((CREATE_ERA_ORDER[era] ?? 0) >= CREATE_ERA_ORDER.copper) {
+  if (era === 'none') {
+    return new Set()
+  }
+  let order = CREATE_ERA_ORDER[era] ?? 0
+  let kept = new Set()
+  if (order >= CREATE_ERA_ORDER.andesite) {
+    for (let id of CREATE_ANDESITE_ITEMS) kept.add(id)
+  }
+  if (order >= CREATE_ERA_ORDER.copper) {
     for (let id of CREATE_COPPER_ITEMS) kept.add(id)
   }
-  if ((CREATE_ERA_ORDER[era] ?? 0) >= CREATE_ERA_ORDER.brass) {
+  if (order >= CREATE_ERA_ORDER.brass) {
     for (let id of CREATE_BRASS_ITEMS) kept.add(id)
   }
-  if ((CREATE_ERA_ORDER[era] ?? 0) >= CREATE_ERA_ORDER.trains) {
+  if (order >= CREATE_ERA_ORDER.trains) {
     for (let id of CREATE_TRAINS_ITEMS) kept.add(id)
   }
   return kept
@@ -450,9 +458,21 @@ const COPYCAT_FLUID_ITEMS = [
 ]
 
 /**
- * Возвращает массив ID жидкостных труб Copycats+, заблокированных в андезитовой эре.
+ * Возвращает массив ID предметов Copycats+, заблокированных в текущей эпохе.
+ * В эпохе 'none' убирает ВСЕ предметы Copycats+, в 'andesite' — жидкостные трубы.
  */
 global.getRemovedCopycatItems = () => {
+  if (global.CREATE_ERA === 'none') {
+    let removed = []
+    let allIds = Item.getTypeList()
+    for (let i = 0; i < allIds.length; i++) {
+      let id = String(allIds[i])
+      if (id.startsWith('copycats:')) {
+        removed.push(id)
+      }
+    }
+    return removed
+  }
   if (global.CREATE_ERA !== 'andesite') {
     return []
   }

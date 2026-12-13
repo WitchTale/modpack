@@ -1,0 +1,22 @@
+{
+  "type": "enhancedcelestials2core:text_components",
+  "settings": {
+    "components": {
+      "start_notification": {
+        "type": "CHAT",
+        "component": {
+          "key": "enhancedcelestials.notification.super_miners_moon.rise",
+          "style": {
+            "color": "gold"
+          }
+        }
+      },
+      "end_notification": {
+        "type": "CHAT",
+        "component": {
+          "key": "enhancedcelestials.notification.super_miners_moon.set"
+        }
+      }
+    }
+  }
+}

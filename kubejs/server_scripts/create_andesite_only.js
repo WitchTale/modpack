@@ -13,20 +13,50 @@ ServerEvents.recipes(event => {
 
   if (era === 'all') return
 
+  if (era === 'none') {
+    event.remove({ mod: 'create' })
+    event.remove({ mod: 'copycats' })
+    event.remove({ id: 'manual_labour:workstone/brass_ingot_to_brass_sheet' })
+  }
+
   // 2. Отключаем типы рецептов станков, ещё не открытых в текущей эпохе
   let disabledTypes = []
-  if (era === 'andesite') {
-    disabledTypes.push('create:filling', 'create:emptying')
-  }
-  if (era === 'andesite' || era === 'copper') {
+  if (era === 'none') {
     disabledTypes.push(
+      'create:conversion',
+      'create:crushing',
+      'create:cutting',
+      'create:milling',
+      'create:basin',
+      'create:mixing',
+      'create:compacting',
+      'create:pressing',
+      'create:sandpaper_polishing',
+      'create:splashing',
+      'create:haunting',
       'create:deploying',
+      'create:filling',
+      'create:emptying',
+      'create:item_application',
       'create:mechanical_crafting',
       'create:sequenced_assembly',
-      'create:sandpaper_polishing',
       'create:toolbox_dyeing',
       'create:item_copying'
     )
+  } else {
+    if (era === 'andesite') {
+      disabledTypes.push('create:filling', 'create:emptying')
+    }
+    if (era === 'andesite' || era === 'copper') {
+      disabledTypes.push(
+        'create:deploying',
+        'create:mechanical_crafting',
+        'create:sequenced_assembly',
+        'create:sandpaper_polishing',
+        'create:toolbox_dyeing',
+        'create:item_copying'
+      )
+    }
   }
   for (let type of disabledTypes) {
     event.remove({ type: type })
@@ -88,9 +118,24 @@ ServerEvents.recipes(event => {
 ServerEvents.tags('item', event => {
   let era = global.refreshCreateEra()
   if (era === 'all') return
+  if (era === 'none') {
+    event.removeAllTagsFrom('@create', '@copycats')
+  }
   let removedItems = global.getRemovedCreateItems().concat(global.getRemovedCopycatItems())
   for (let id of removedItems) {
     event.removeAllTagsFrom(id)
+  }
+})
+
+ServerEvents.tags('block', event => {
+  if (global.refreshCreateEra() === 'none') {
+    event.removeAllTagsFrom('@create', '@copycats')
+  }
+})
+
+ServerEvents.tags('fluid', event => {
+  if (global.refreshCreateEra() === 'none') {
+    event.removeAllTagsFrom('@create')
   }
 })
 
@@ -143,12 +188,14 @@ const COPYCAT_STONECUTTING_OVERRIDES = [
 
 ServerEvents.generateData('after_mods', event => {
   let era = global.refreshCreateEra()
-  if (era === 'andesite' || era === 'copper') {
+  if (era === 'none' || era === 'andesite' || era === 'copper') {
     let emptyModifier = { type: 'neoforge:none' }
     event.json('create:neoforge/biome_modifier/zinc_ore', emptyModifier)
     event.json('create:neoforge/biome_modifier/striated_ores_overworld', emptyModifier)
     event.json('create:neoforge/biome_modifier/striated_ores_nether', emptyModifier)
+  }
 
+  if (era === 'andesite' || era === 'copper') {
     for (let entry of COPYCAT_STONECUTTING_OVERRIDES) {
       event.json(entry[0], {
         type: 'minecraft:stonecutting',

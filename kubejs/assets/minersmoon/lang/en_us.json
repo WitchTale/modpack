@@ -1,0 +1,10 @@
+{
+  "enhancedcelestials.name.miners_moon": "Miner's Moon",
+  "enhancedcelestials.notification.miners_moon.rise": "The \"Miner's Moon\" rises... Ores provide better drops.",
+  "enhancedcelestials.notification.miners_moon.set": "The \"Miner's Moon\" sets...",
+  "lunar.event.enhancedcelestials.miners_moon": "Miner's Moon",
+  "enhancedcelestials.name.super_miners_moon": "Super Miner's Moon",
+  "enhancedcelestials.notification.super_miners_moon.rise": "The \"Super Miner's Moon\" rises... Ores provide better drops.",
+  "enhancedcelestials.notification.super_miners_moon.set": "The \"Super Miner's Moon\" sets...",
+  "lunar.event.enhancedcelestials.super_miners_moon": "Super Miner's Moon"
+}

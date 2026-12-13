@@ -1,13 +1,13 @@
-{
+﻿{
     "profileName":  "WitchTale",
     "minecraftVersion":  "1.21.1",
     "loader":  "NeoForge",
-    "updatedAt":  "2026-12-12T08:56:39.15044+00:00",
+    "updatedAt":  "2026-12-13T15:10:45.6731093Z",
     "counts":  {
-                   "total":  150,
-                   "common":  135,
+                   "total":  155,
+                   "common":  139,
                    "client":  12,
-                   "server":  0,
+                   "server":  1,
                    "optional":  3
                },
     "mods":  [
@@ -66,6 +66,13 @@
                      "path":  "mods/common/atlas_api-1.21.1-1.2.0.jar",
                      "size":  28419,
                      "sha1":  "79487e97bd6dbbd6cfbdbcd4fbf1a7ac34fb8998"
+                 },
+                 {
+                     "name":  "attributefix-neoforge-1.21.1-21.1.3.jar",
+                     "side":  "common",
+                     "path":  "mods/common/attributefix-neoforge-1.21.1-21.1.3.jar",
+                     "size":  19809,
+                     "sha1":  "7aae849f6d2a6cb1368227407ea5deb552e100ba"
                  },
                  {
                      "name":  "Axiom-6.1.5-for-MC1.21.1-bm.jar",
@@ -150,6 +157,13 @@
                      "path":  "mods/common/bookshelfinspector-neoforge-2.4+1.21.1.jar",
                      "size":  410198,
                      "sha1":  "c83e6193a97f3c920d06bb28ac6eb30158eae11b"
+                 },
+                 {
+                     "name":  "bookshelf-neoforge-1.21.1-21.1.81.jar",
+                     "side":  "common",
+                     "path":  "mods/common/bookshelf-neoforge-1.21.1-21.1.81.jar",
+                     "size":  328813,
+                     "sha1":  "efc4cda6da4dd879f24d057ed0a6413764c9ba40"
                  },
                  {
                      "name":  "bundle-api-neoforge-1.1.0.jar",
@@ -670,6 +684,13 @@
                      "sha1":  "856b2e281b405dab7ca1584a7e9d053e76cc268b"
                  },
                  {
+                     "name":  "prickle-neoforge-1.21.1-21.1.11.jar",
+                     "side":  "common",
+                     "path":  "mods/common/prickle-neoforge-1.21.1-21.1.11.jar",
+                     "size":  84812,
+                     "sha1":  "5174059ecf97340a0de5ef211b938de26c4eaa36"
+                 },
+                 {
                      "name":  "ranged_weapon_api-neoforge-3.0.0+1.21.1.jar",
                      "side":  "common",
                      "path":  "mods/common/ranged_weapon_api-neoforge-3.0.0+1.21.1.jar",
@@ -738,6 +759,13 @@
                      "path":  "mods/common/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
                      "size":  163020,
                      "sha1":  "6b98eb4e64344bb8aba424187ed08bf04e59dccf"
+                 },
+                 {
+                     "name":  "show-me-your-skin-neoforge-2.1.0+1.21.1.jar",
+                     "side":  "common",
+                     "path":  "mods/common/show-me-your-skin-neoforge-2.1.0+1.21.1.jar",
+                     "size":  169342,
+                     "sha1":  "1e39cee76073b3169c9ecb18932b04cd8734a241"
                  },
                  {
                      "name":  "slabbed-0.6.13-alpha+1.21.1-neoforge.jar",
@@ -883,15 +911,15 @@
                      "name":  "wtorigins-1.1.6.jar",
                      "side":  "common",
                      "path":  "mods/common/wtorigins-1.1.6.jar",
-                     "size":  227505,
-                     "sha1":  "0efa76cd18057f477662cd043f61a6275a13fbd4"
+                     "size":  244925,
+                     "sha1":  "a01e1a20c9bbd7863e07ecfd8eaf9c07c4e83e6b"
                  },
                  {
                      "name":  "wtpack-1.1.1.jar",
                      "side":  "common",
                      "path":  "mods/common/wtpack-1.1.1.jar",
-                     "size":  1229065,
-                     "sha1":  "537fbe36d08ca16af64c996a842fc9b74f6a5079"
+                     "size":  1231587,
+                     "sha1":  "0c2810d8631a9ed3334aa81c5f55423da5e69c23"
                  },
                  {
                      "name":  "wtsatchel-1.0.0.jar",
@@ -904,15 +932,15 @@
                      "name":  "wtskins-1.0.0.jar",
                      "side":  "common",
                      "path":  "mods/common/wtskins-1.0.0.jar",
-                     "size":  149013,
-                     "sha1":  "9a596a81dd4add816fb1978b69d7c8dabe62c342"
+                     "size":  156124,
+                     "sha1":  "02e5f1d323bcd103e49fed399c28dcd1ffdc9385"
                  },
                  {
                      "name":  "wtsouls-1.1.2.jar",
                      "side":  "common",
                      "path":  "mods/common/wtsouls-1.1.2.jar",
-                     "size":  258434,
-                     "sha1":  "7c40083323aaf0785864800616fc2905fcc0a356"
+                     "size":  265302,
+                     "sha1":  "c7c0869dc54323e3a58d2f2432575ad2868df2e1"
                  },
                  {
                      "name":  "wtspellscompat-1.1.1.jar",
@@ -929,18 +957,18 @@
                      "sha1":  "01821a56c8f4fa65d7cda580a61a9df624e305cb"
                  },
                  {
-                     "name":  "wtvanilla-1.3.12.jar",
+                     "name":  "wtvanilla-1.3.13.jar",
                      "side":  "common",
-                     "path":  "mods/common/wtvanilla-1.3.12.jar",
-                     "size":  424794,
-                     "sha1":  "d942324da41c4ba453bb661f84e8d761b96a311d"
+                     "path":  "mods/common/wtvanilla-1.3.13.jar",
+                     "size":  507760,
+                     "sha1":  "4f068c4910f78b9048f89882f0d54608d30f565d"
                  },
                  {
                      "name":  "wtvillagers-1.2.1.jar",
                      "side":  "common",
                      "path":  "mods/common/wtvillagers-1.2.1.jar",
-                     "size":  377929,
-                     "sha1":  "7627a59d107cd595471363b67ad59e948a70a0e5"
+                     "size":  379715,
+                     "sha1":  "5d3b737292bb12b8e6109643975fd6393caa8ddd"
                  },
                  {
                      "name":  "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
@@ -1039,6 +1067,13 @@
                      "path":  "mods/client/sodium-neoforge-0.8.15+mc1.21.1.jar",
                      "size":  1298426,
                      "sha1":  "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+                 },
+                 {
+                     "name":  "EssentialCore-1.21.1-6.0.0.jar",
+                     "side":  "server",
+                     "path":  "mods/server/EssentialCore-1.21.1-6.0.0.jar",
+                     "size":  145259,
+                     "sha1":  "c2608c4405b01ea0ef7fc3cf7f76e22dc718b735"
                  },
                  {
                      "name":  "ArmoredArms-v1.1.1-1.21.1-neoforge-release.jar",

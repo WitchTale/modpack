@@ -1,0 +1,10 @@
+{
+  "enhancedcelestials.name.miners_moon": "Луна шахтёра",
+  "enhancedcelestials.notification.miners_moon.rise": "Восходит луна шахтёра… Руды приносят более богатую добычу.",
+  "enhancedcelestials.notification.miners_moon.set": "Заходит луна шахтёра…",
+  "lunar.event.enhancedcelestials.miners_moon": "Луна шахтёра",
+  "enhancedcelestials.name.super_miners_moon": "Шахтёрское суперлуние",
+  "enhancedcelestials.notification.super_miners_moon.rise": "Восходит шахтёрское суперлуние… Недра осыпают рудами ещё щедрее.",
+  "enhancedcelestials.notification.super_miners_moon.set": "Заходит шахтёрское суперлуние…",
+  "lunar.event.enhancedcelestials.super_miners_moon": "Шахтёрское суперлуние"
+}
