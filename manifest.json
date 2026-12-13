@@ -4,9 +4,9 @@
   "loader": "NeoForge",
   "updatedAt": "2026-12-13T18:58:32.1267030Z",
   "counts": {
-    "total": 162,
+    "total": 163,
     "common": 145,
-    "client": 13,
+    "client": 14,
     "server": 1,
     "optional": 3
   },
@@ -1109,6 +1109,13 @@
       "path": "mods/client/sodium-neoforge-0.8.15+mc1.21.1.jar",
       "size": 1298426,
       "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+    },
+    {
+      "name": "LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
+      "size": 432506,
+      "sha1": "7f3963c6031fdbcd80742de2b06c0de55757f2d6"
     },
     {
       "name": "stendhal-1.4.1-1.21.jar",
