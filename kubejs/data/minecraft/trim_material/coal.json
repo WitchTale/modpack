@@ -1,0 +1,9 @@
+{
+  "asset_name": "coal",
+  "description": {
+    "color": "#4A4852",
+    "translate": "trim_material.minecraft.coal"
+  },
+  "ingredient": "minecraft:coal",
+  "item_model_index": 0.05
+}

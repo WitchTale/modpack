@@ -8,7 +8,7 @@
     "surchargePerNeglectedDay - percent added per neglected day per need",
     "closedAtNight            - ordinary villagers do not trade at night (wandering traders do)",
     "diamondCosts             - diamond tools and armor also cost diamonds",
-    "professionArmor          - leather armor on villagers grows with profession level",
+    "professionArmor          - leather armor on villagers grows with profession level (boots 2, leggings 3, chestplate 4, helmet 5)",
     "passiveHealing           - injured fed villagers slowly heal",
     "playerFeeding            - Shift + right click with food feeds a villager",
     "spamInflation            - buying the same offer again and again gets pricier within a day",
@@ -16,8 +16,10 @@
     "spamSurchargePerPurchase - percent added per extra same-offer purchase",
     "golemNerf                - iron golems need food and one hostile mob gives one golem",
     "camelTransport           - carry villagers on a camel",
-    "traderExtensions         - richer wandering trader offers",
-    "stylistLeatherworker     - leatherworkers sell trimmed leather armor",
+    "traderExtensions         - richer wandering trader offers (buys and sells, rare heads, discs, trims, sherds, biome maps, treasure books)",
+    "levelUpOnRestock         - a villager that earned a new profession level gets it at its next restock",
+    "minorPositiveGossipPercent - strength of curing gossip (minor_positive) in percent, 100 = vanilla; trade.json discount cap still applies",
+    "stylistLeatherworker     - leatherworkers sell trimmed and enchanted leather armor",
     "naturalTraderSpawnOnly   - wandering traders spawn only on natural ground"
   ],
   "villagerLife": {
@@ -27,7 +29,7 @@
     "surchargePerNeglectedDay": 5,
     "closedAtNight": true,
     "diamondCosts": true,
-    "professionArmor": false,
+    "professionArmor": true,
     "passiveHealing": true,
     "playerFeeding": true,
     "spamInflation": true,
@@ -36,6 +38,8 @@
     "golemNerf": true,
     "camelTransport": true,
     "traderExtensions": true,
+    "levelUpOnRestock": true,
+    "minorPositiveGossipPercent": 300,
     "stylistLeatherworker": true,
     "naturalTraderSpawnOnly": true
   }
