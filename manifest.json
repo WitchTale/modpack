@@ -2,11 +2,11 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-13T18:58:32.1267030Z",
+  "updatedAt": "2026-12-15T05:35:13.0000000Z",
   "counts": {
-    "total": 163,
+    "total": 164,
     "common": 145,
-    "client": 14,
+    "client": 15,
     "server": 1,
     "optional": 3
   },
@@ -992,18 +992,18 @@
       "sha1": "01821a56c8f4fa65d7cda580a61a9df624e305cb"
     },
     {
-      "name": "wtvanilla-1.4.6.jar",
+      "name": "wtvanilla-1.4.7.jar",
       "side": "common",
-      "path": "mods/common/wtvanilla-1.4.6.jar",
-      "size": 1154485,
-      "sha1": "1689a528b47a8cfdbf8a8a54b93a8886b3e91d63"
+      "path": "mods/common/wtvanilla-1.4.7.jar",
+      "size": 1160476,
+      "sha1": "478f1acc0ff8bf2cbf7c476ddbd47cd9f36df0f0"
     },
     {
-      "name": "wtvillagers-1.2.1.jar",
+      "name": "wtvillagers-1.2.2.jar",
       "side": "common",
-      "path": "mods/common/wtvillagers-1.2.1.jar",
-      "size": 392246,
-      "sha1": "8107d1bc6f66d3c6c62339ea0d4006e2b1e5e59f"
+      "path": "mods/common/wtvillagers-1.2.2.jar",
+      "size": 393925,
+      "sha1": "d141fd8b4fa3b5a546ee2be885a877c6eb67eae5"
     },
     {
       "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
@@ -1151,6 +1151,13 @@
       "path": "mods/optional/purescale-normal-neoforge-mc1.21.1-1.3.5.jar",
       "size": 381071,
       "sha1": "3ec3764171a28b8b65a8efa3effeb8e3a88a9426"
+    },
+    {
+      "name": "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+      "size": 381204,
+      "sha1": "bddbccd689529f7f7ab04479e62c5e09b0be6be5"
     }
   ]
 }
