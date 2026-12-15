@@ -2,10 +2,10 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-15T05:35:13.0000000Z",
+  "updatedAt": "2026-12-15T20:15:49.0000000Z",
   "counts": {
-    "total": 164,
-    "common": 145,
+    "total": 163,
+    "common": 144,
     "client": 15,
     "server": 1,
     "optional": 3
@@ -803,13 +803,6 @@
       "sha1": "1e39cee76073b3169c9ecb18932b04cd8734a241"
     },
     {
-      "name": "slabbed-0.6.13-alpha+1.21.1-neoforge.jar",
-      "side": "common",
-      "path": "mods/common/slabbed-0.6.13-alpha+1.21.1-neoforge.jar",
-      "size": 380936,
-      "sha1": "1fde0edab4b1111a5a38fd8667296260b714081d"
-    },
-    {
       "name": "smallships-neoforge-1.21.1-2.0.2.jar",
       "side": "common",
       "path": "mods/common/smallships-neoforge-1.21.1-2.0.2.jar",
@@ -992,18 +985,18 @@
       "sha1": "01821a56c8f4fa65d7cda580a61a9df624e305cb"
     },
     {
-      "name": "wtvanilla-1.4.7.jar",
+      "name": "wtvanilla-1.4.8.jar",
       "side": "common",
-      "path": "mods/common/wtvanilla-1.4.7.jar",
-      "size": 1160476,
-      "sha1": "478f1acc0ff8bf2cbf7c476ddbd47cd9f36df0f0"
+      "path": "mods/common/wtvanilla-1.4.8.jar",
+      "size": 1157282,
+      "sha1": "05b389b3444dd7d096d673208541493f5402495a"
     },
     {
-      "name": "wtvillagers-1.2.2.jar",
+      "name": "wtvillagers-1.2.3.jar",
       "side": "common",
-      "path": "mods/common/wtvillagers-1.2.2.jar",
-      "size": 393925,
-      "sha1": "d141fd8b4fa3b5a546ee2be885a877c6eb67eae5"
+      "path": "mods/common/wtvillagers-1.2.3.jar",
+      "size": 394615,
+      "sha1": "b92a4caa2dc72ad6bc07f133b080857666ed0495"
     },
     {
       "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
