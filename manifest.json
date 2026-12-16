@@ -2,12 +2,12 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-16T05:45:35.0000000Z",
+  "updatedAt": "2026-12-16T06:44:19.0000000Z",
   "counts": {
-    "total": 184,
-    "common": 155,
-    "client": 17,
-    "server": 2,
+    "total": 189,
+    "common": 157,
+    "client": 19,
+    "server": 3,
     "optional": 10
   },
   "mods": [
@@ -684,6 +684,13 @@
       "sha1": "9a019626832352eec5e0f7462e3f75a5b83eff31"
     },
     {
+      "name": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+      "side": "common",
+      "path": "mods/common/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+      "size": 60296,
+      "sha1": "1bea6b61378ba80f038256c4345d9ff3b67928c4"
+    },
+    {
       "name": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
       "side": "common",
       "path": "mods/common/OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
@@ -864,6 +871,13 @@
       "path": "mods/common/smallships-neoforge-1.21.1-2.0.2.jar",
       "size": 2815793,
       "sha1": "4d5235f78d94a0feddb58d27546350ca3c999f1e"
+    },
+    {
+      "name": "spark-1.10.124-neoforge.jar",
+      "side": "common",
+      "path": "mods/common/spark-1.10.124-neoforge.jar",
+      "size": 3642581,
+      "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6"
     },
     {
       "name": "spell_engine-neoforge-1.10.9+1.21.1.jar",
@@ -1104,6 +1118,13 @@
       "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72"
     },
     {
+      "name": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "side": "client",
+      "path": "mods/client/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "size": 220193,
+      "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e"
+    },
+    {
       "name": "Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.4.jar",
       "side": "client",
       "path": "mods/client/Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.4.jar",
@@ -1151,6 +1172,13 @@
       "path": "mods/client/Iceberg-1.21.1-neoforge-1.3.3.jar",
       "size": 212936,
       "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b"
+    },
+    {
+      "name": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "size": 368896,
+      "sha1": "f991166f7c82b493481c876e3c83c9fac4159671"
     },
     {
       "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -1214,6 +1242,13 @@
       "path": "mods/client/stendhal-1.4.1-1.21.jar",
       "size": 479928,
       "sha1": "a653cc8d30a28d600ad6e1b3045564ebf9d67efc"
+    },
+    {
+      "name": "Chunky-NeoForge-1.4.23.jar",
+      "side": "server",
+      "path": "mods/server/Chunky-NeoForge-1.4.23.jar",
+      "size": 340572,
+      "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9"
     },
     {
       "name": "EssentialCore-1.21.1-6.0.0.jar",
@@ -1300,5 +1335,5 @@
       "sha1": "3ec3764171a28b8b65a8efa3effeb8e3a88a9426"
     }
   ],
-  "generated": "2026-12-16T06:32:50.3681830Z"
+  "generated": "2026-12-16T06:44:19.0000000Z"
 }

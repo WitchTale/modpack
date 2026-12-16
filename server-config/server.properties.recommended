@@ -1,0 +1,24 @@
+# Witch Tale Recommended Dedicated Server Properties (MC 1.21.1 / NeoForge 21.1.268)
+# Merge these performance-tuned values into your server.properties on ApexNodes / dedicated hosts.
+
+# Chunk view & simulation distance (balanced for modded 1.21.1 TPS + bandwidth)
+view-distance=10
+simulation-distance=8
+
+# Reduce distant entity packet traffic without affecting gameplay feel
+entity-broadcast-range-percentage=75
+
+# Faster region I/O with LZ4 compression (supported natively in MC 1.21+)
+region-file-compression=lz4
+
+# Non-blocking chunk writes to prevent main-thread disk I/O stalls
+sync-chunk-writes=false
+
+# Standard packet compression threshold (bytes)
+network-compression-threshold=256
+
+# Generous watchdog timeout for heavy modded worldgen / first-load ticks
+max-tick-time=120000
+
+# Enable native epoll/kqueue transport on Linux hosts
+use-native-transport=true
