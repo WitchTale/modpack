@@ -2,7 +2,7 @@
 	#Show Patchouli as book list button icon
 	patchouliAsButtonIcon = false
 	#Extra book item ids to treat as books in the open logic.
-	customBookIds = []
+	customBookIds = ["irons_jewelry:jewelcrafting_guide"]
 	#These won't appear in the book list.
 	ignoredBookIds = []
 	#Horizontal offset for the books pane, relative to left of inventory panel.
