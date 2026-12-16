@@ -2,7 +2,7 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-15T20:15:49.0000000Z",
+  "updatedAt": "2026-12-16T01:42:33.0000000Z",
   "counts": {
     "total": 163,
     "common": 144,
@@ -985,11 +985,11 @@
       "sha1": "01821a56c8f4fa65d7cda580a61a9df624e305cb"
     },
     {
-      "name": "wtvanilla-1.4.8.jar",
+      "name": "wtvanilla-1.4.9.jar",
       "side": "common",
-      "path": "mods/common/wtvanilla-1.4.8.jar",
-      "size": 1157282,
-      "sha1": "05b389b3444dd7d096d673208541493f5402495a"
+      "path": "mods/common/wtvanilla-1.4.9.jar",
+      "size": 1147479,
+      "sha1": "2d897da8cb46a4040616da53646c20c0cec0c86a"
     },
     {
       "name": "wtvillagers-1.2.3.jar",
