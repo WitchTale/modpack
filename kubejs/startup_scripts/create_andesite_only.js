@@ -151,6 +151,10 @@ const CREATE_ANDESITE_ITEMS = [
   'create:andesite_bars',
   'create:andesite_scaffolding',
   'create:andesite_door',
+
+  // Горелка всполоха: нужна для варки зелий в алхимическом котле после входа в Нижний мир
+  'create:empty_blaze_burner',
+  'create:blaze_burner',
 ]
 
 for (let color of CREATE_COLORS) {
@@ -184,9 +188,7 @@ const CREATE_COPPER_ITEMS = [
   'create:steam_engine',
   'create:steam_whistle',
 
-  // Горелка всполоха
-  'create:empty_blaze_burner',
-  'create:blaze_burner',
+  // Горелка всполоха (кекс всполоха остаётся в медной эре)
   'create:blaze_cake',
   'create:blaze_cake_base',
 

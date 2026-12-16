@@ -2,13 +2,13 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-16T01:42:33.0000000Z",
+  "updatedAt": "2026-12-16T05:45:35.0000000Z",
   "counts": {
-    "total": 163,
-    "common": 144,
-    "client": 15,
-    "server": 1,
-    "optional": 3
+    "total": 184,
+    "common": 155,
+    "client": 17,
+    "server": 2,
+    "optional": 10
   },
   "mods": [
     {
@@ -103,6 +103,13 @@
       "sha1": "4c96e24c452b28eb9f4cbe9e45f27b588d48cc08"
     },
     {
+      "name": "balm-neoforge-1.21.1-21.0.68.jar",
+      "side": "common",
+      "path": "mods/common/balm-neoforge-1.21.1-21.0.68.jar",
+      "size": 786009,
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0"
+    },
+    {
       "name": "bards_rpg-neoforge-1.2.2-1.21.1.jar",
       "side": "common",
       "path": "mods/common/bards_rpg-neoforge-1.2.2-1.21.1.jar",
@@ -152,18 +159,11 @@
       "sha1": "294ae397c011980623bf155f9dfce82bb81865a0"
     },
     {
-      "name": "blueprint-1.21.1-8.1.0.jar",
+      "name": "blueprint-1.21.1-8.2.5.jar",
       "side": "common",
-      "path": "mods/common/blueprint-1.21.1-8.1.0.jar",
-      "size": 1198111,
-      "sha1": "980070b8bba4c0ddbeb1c665e48d9d74841ab35a"
-    },
-    {
-      "name": "bookshelfinspector-neoforge-2.4+1.21.1.jar",
-      "side": "common",
-      "path": "mods/common/bookshelfinspector-neoforge-2.4+1.21.1.jar",
-      "size": 410198,
-      "sha1": "c83e6193a97f3c920d06bb28ac6eb30158eae11b"
+      "path": "mods/common/blueprint-1.21.1-8.2.5.jar",
+      "size": 1253479,
+      "sha1": "9f001f624e0413f660ef9e1a2faa884c0e58f93d"
     },
     {
       "name": "bookshelf-neoforge-1.21.1-21.1.81.jar",
@@ -171,6 +171,13 @@
       "path": "mods/common/bookshelf-neoforge-1.21.1-21.1.81.jar",
       "size": 328813,
       "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40"
+    },
+    {
+      "name": "bookshelfinspector-neoforge-2.4+1.21.1.jar",
+      "side": "common",
+      "path": "mods/common/bookshelfinspector-neoforge-2.4+1.21.1.jar",
+      "size": 410198,
+      "sha1": "c83e6193a97f3c920d06bb28ac6eb30158eae11b"
     },
     {
       "name": "bundle-api-neoforge-1.1.0.jar",
@@ -194,11 +201,11 @@
       "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef"
     },
     {
-      "name": "cloth-config-15.0.140-neoforge.jar",
+      "name": "cloth-config-15.0.166-neoforge.jar",
       "side": "common",
-      "path": "mods/common/cloth-config-15.0.140-neoforge.jar",
-      "size": 1163890,
-      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+      "path": "mods/common/cloth-config-15.0.166-neoforge.jar",
+      "size": 1164704,
+      "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28"
     },
     {
       "name": "configurable-3.5.3+1.21.1-neoforge.jar",
@@ -264,11 +271,11 @@
       "sha1": "cb04d2f1ecbe5ecbca3b1ea4d7a6cc1fa74e3aee"
     },
     {
-      "name": "diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
+      "name": "diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
       "side": "common",
-      "path": "mods/common/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
-      "size": 1433711,
-      "sha1": "8a200afdbbe2415c93ab0424e7f8c46d2ae8738c"
+      "path": "mods/common/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+      "size": 2086886,
+      "sha1": "b1352e067553a455881481039a83bd393d7d6b97"
     },
     {
       "name": "dio_extended_resources-1.1.1.jar",
@@ -292,11 +299,25 @@
       "sha1": "8d4144baf56d98c299a3e7ab07f252d866f4f3a6"
     },
     {
+      "name": "echovoids-2.0.3_beta-neoforge-1.21.1.jar",
+      "side": "common",
+      "path": "mods/common/echovoids-2.0.3_beta-neoforge-1.21.1.jar",
+      "size": 171197341,
+      "sha1": "511d5e2ba590cf24ebca48e5e22998ed71d10911"
+    },
+    {
       "name": "emi-1.1.24+1.21.1+neoforge.jar",
       "side": "common",
       "path": "mods/common/emi-1.1.24+1.21.1+neoforge.jar",
       "size": 1111538,
       "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a"
+    },
+    {
+      "name": "enchantment_enhancements-neoforge-1.21.1-1.7.0.jar",
+      "side": "common",
+      "path": "mods/common/enchantment_enhancements-neoforge-1.21.1-1.7.0.jar",
+      "size": 52826,
+      "sha1": "3f87ab869076c8961704aab6c6d81f6d189348b6"
     },
     {
       "name": "Enhanced-Celestials-2-Core-NeoForge-1.21.1-2.0.3.4.jar",
@@ -341,6 +362,13 @@
       "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11"
     },
     {
+      "name": "formations-1.0.4-neoforge-mc1.21.jar",
+      "side": "common",
+      "path": "mods/common/formations-1.0.4-neoforge-mc1.21.jar",
+      "size": 287525,
+      "sha1": "3845f96c9304f6956688f7a35205e9354bf411b0"
+    },
+    {
       "name": "framework-neoforge-1.21.1-0.13.11.jar",
       "side": "common",
       "path": "mods/common/framework-neoforge-1.21.1-0.13.11.jar",
@@ -362,11 +390,25 @@
       "sha1": "e3d4bb80a06f619be989ab529d0cd4e33e076943"
     },
     {
-      "name": "handson_delight-neoforge-1.21.1-1.9.0.jar",
+      "name": "goety-3.2.4.jar",
       "side": "common",
-      "path": "mods/common/handson_delight-neoforge-1.21.1-1.9.0.jar",
-      "size": 2156444,
-      "sha1": "3555e851f2d06494ad8ab37c732c094fdbb4fbf3"
+      "path": "mods/common/goety-3.2.4.jar",
+      "size": 98654829,
+      "sha1": "56e2f26bb904dac685e0b2f0df39bba369c648f5"
+    },
+    {
+      "name": "guide_shelf-1.3.9.jar",
+      "side": "common",
+      "path": "mods/common/guide_shelf-1.3.9.jar",
+      "size": 87930,
+      "sha1": "d33d280d3386d287b5ef84d8874136ae19fe829c"
+    },
+    {
+      "name": "handson_delight-neoforge-1.21.1-1.10.0.jar",
+      "side": "common",
+      "path": "mods/common/handson_delight-neoforge-1.21.1-1.10.0.jar",
+      "size": 2200304,
+      "sha1": "7dc819842d54accc46e2d50a3a14c987bf1cded4"
     },
     {
       "name": "handson_fishing-neoforge-1.21.1-1.1.1.jar",
@@ -404,11 +446,11 @@
       "sha1": "2f8d934d04111037dcf3fe7b04c96aec892da744"
     },
     {
-      "name": "irons_lib-1.21.1-2.4.0.jar",
+      "name": "irons_lib-1.21.1-2.5.0.jar",
       "side": "common",
-      "path": "mods/common/irons_lib-1.21.1-2.4.0.jar",
-      "size": 490515,
-      "sha1": "de1eda4fd210ac622ef8df8e3245366ca0da5491"
+      "path": "mods/common/irons_lib-1.21.1-2.5.0.jar",
+      "size": 515870,
+      "sha1": "bff0d76b0b48ad39f55ffadd560e49f59fef644d"
     },
     {
       "name": "irons_spellbooks-1.21.1-3.16.4.jar",
@@ -432,11 +474,11 @@
       "sha1": "4fcb38e30b7654cf94bdf7b4e1511ed860c31aae"
     },
     {
-      "name": "kitchenprojectiles-1.0.11+mc1.21.1+neoforge.jar",
+      "name": "kitchenprojectiles-1.0.15+mc1.21.1+neoforge.jar",
       "side": "common",
-      "path": "mods/common/kitchenprojectiles-1.0.11+mc1.21.1+neoforge.jar",
-      "size": 52832,
-      "sha1": "727a8ec3409254152b5e98dbe7ba798988728cf6"
+      "path": "mods/common/kitchenprojectiles-1.0.15+mc1.21.1+neoforge.jar",
+      "size": 52775,
+      "sha1": "13475e792fb6a7d8c8e84e98566f691aea1975e1"
     },
     {
       "name": "kubejs-neoforge-2101.7.2-build.381.jar",
@@ -458,13 +500,6 @@
       "path": "mods/common/letsdo-brewery-neoforge-2.1.15.jar",
       "size": 1675265,
       "sha1": "6803e920e04516e4059b25fe0b07e64fe339a459"
-    },
-    {
-      "name": "letsdocompat-neoforge-2.3.1.jar",
-      "side": "common",
-      "path": "mods/common/letsdocompat-neoforge-2.3.1.jar",
-      "size": 28635,
-      "sha1": "5bc9d88a18793a808ecce9bab0218995c1b9f5c3"
     },
     {
       "name": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
@@ -495,11 +530,11 @@
       "sha1": "22cddc92a7bca8d9816de608355a8329566e44cb"
     },
     {
-      "name": "letsdo-meadow-neoforge-1.4.11.jar",
+      "name": "letsdo-meadow-neoforge-1.4.12.jar",
       "side": "common",
-      "path": "mods/common/letsdo-meadow-neoforge-1.4.11.jar",
-      "size": 2294688,
-      "sha1": "ee0620ba093849dafce0f876b61e12a10382fac3"
+      "path": "mods/common/letsdo-meadow-neoforge-1.4.12.jar",
+      "size": 2300513,
+      "sha1": "53eb2e15f552cf5f672034edd0b428eda4eabc38"
     },
     {
       "name": "letsdo-vinery-neoforge-1.5.6.jar",
@@ -516,6 +551,13 @@
       "sha1": "7b04156119db8d21a18bc98e4c38297ace35ccb2"
     },
     {
+      "name": "letsdocompat-neoforge-2.3.1.jar",
+      "side": "common",
+      "path": "mods/common/letsdocompat-neoforge-2.3.1.jar",
+      "size": 28635,
+      "sha1": "5bc9d88a18793a808ecce9bab0218995c1b9f5c3"
+    },
+    {
       "name": "lithium-neoforge-0.15.4+mc1.21.1.jar",
       "side": "common",
       "path": "mods/common/lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -523,11 +565,11 @@
       "sha1": "97212e45c963730bbfc7c44780df99317814c21b"
     },
     {
-      "name": "manual_labour-1.21.1-2.7.0.jar",
+      "name": "manual_labour-1.21.1-2.8.2.jar",
       "side": "common",
-      "path": "mods/common/manual_labour-1.21.1-2.7.0.jar",
-      "size": 2400703,
-      "sha1": "3295fa191a6a043e924c5c6a5ecc8fb16be0cb22"
+      "path": "mods/common/manual_labour-1.21.1-2.8.2.jar",
+      "size": 2416693,
+      "sha1": "7459cfa1a29f148f471dc845ee027f27c73d259d"
     },
     {
       "name": "mcd_d_nether-neoforge-1.21.1-1.3.3.jar",
@@ -614,11 +656,11 @@
       "sha1": "394ceee6751bb4139972337828d6b2fb61272a85"
     },
     {
-      "name": "moonlight-1.21.1-3.9.3-neoforge.jar",
+      "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
       "side": "common",
-      "path": "mods/common/moonlight-1.21.1-3.9.3-neoforge.jar",
-      "size": 2394264,
-      "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244"
+      "path": "mods/common/moonlight-1.21.1-3.9.6-neoforge.jar",
+      "size": 2394413,
+      "sha1": "4b60db30bca9e3d032146256ba7553834997ec32"
     },
     {
       "name": "mrpg-lib-neoforge-2.8.4+1.21.1.jar",
@@ -635,11 +677,18 @@
       "sha1": "f8556c45619b21b95741f340b0eaea48f26b4a6b"
     },
     {
-      "name": "Nether-Descent-NeoForge-1.0.14-mc1.21.1.jar",
+      "name": "Nether-Descent-NeoForge-1.0.16-mc1.21.1.jar",
       "side": "common",
-      "path": "mods/common/Nether-Descent-NeoForge-1.0.14-mc1.21.1.jar",
-      "size": 10968905,
-      "sha1": "cd79b881a918b88a141d1fd99ce47a1d7ebe6e9e"
+      "path": "mods/common/Nether-Descent-NeoForge-1.0.16-mc1.21.1.jar",
+      "size": 10970064,
+      "sha1": "9a019626832352eec5e0f7462e3f75a5b83eff31"
+    },
+    {
+      "name": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+      "side": "common",
+      "path": "mods/common/OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+      "size": 546125,
+      "sha1": "13f9804713b57daf4b1f3a519dabd3225c51ef67"
     },
     {
       "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar",
@@ -668,6 +717,13 @@
       "path": "mods/common/paladins-neoforge-3.1.3+1.21.1.jar",
       "size": 3115770,
       "sha1": "0491f4e5c30c15c1aba0a82055ea60ff3b9805e1"
+    },
+    {
+      "name": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "side": "common",
+      "path": "mods/common/Patchouli-1.21.1-93-NEOFORGE.jar",
+      "size": 646777,
+      "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140"
     },
     {
       "name": "PeacefulMoon2-1.21.1-Neoforge-Fabric-1.0.4.jar",
@@ -719,11 +775,11 @@
       "sha1": "54c9089b67c3bf50e5cf8e5fe435d16c577eeb78"
     },
     {
-      "name": "rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "name": "rechiseled-1.3.0-neoforge-mc1.21.jar",
       "side": "common",
-      "path": "mods/common/rechiseled-1.2.6-neoforge-mc1.21.jar",
-      "size": 11526036,
-      "sha1": "a7ca83d2f99520233bfa9ce769a157fe05201639"
+      "path": "mods/common/rechiseled-1.3.0-neoforge-mc1.21.jar",
+      "size": 13882705,
+      "sha1": "a8d379d12e783f87338a79e76223da48efcc34a3"
     },
     {
       "name": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
@@ -761,11 +817,11 @@
       "sha1": "3d1071bc13298dba6142b7c39395e9bb73cca100"
     },
     {
-      "name": "roomfortwo-neoforge-1.21.1-0.3.1.jar",
+      "name": "roomfortwo-neoforge-1.21.1-0.3.2.jar",
       "side": "common",
-      "path": "mods/common/roomfortwo-neoforge-1.21.1-0.3.1.jar",
-      "size": 63625,
-      "sha1": "a991c346fad9b7048a183cef6c6ecaae60a8e8b7"
+      "path": "mods/common/roomfortwo-neoforge-1.21.1-0.3.2.jar",
+      "size": 95677,
+      "sha1": "44234aaac4231720a64b639ba3e5197cdad54f4e"
     },
     {
       "name": "runes-neoforge-1.3.2+1.21.1.jar",
@@ -845,25 +901,25 @@
       "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574"
     },
     {
-      "name": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+      "name": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
       "side": "common",
-      "path": "mods/common/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
-      "size": 593897,
-      "sha1": "4fac9472cbc61d8999591198030b747127934ef5"
+      "path": "mods/common/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "size": 594133,
+      "sha1": "292529a45b87eb3191196752cb1b9694b634ab57"
     },
     {
-      "name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+      "name": "supplementaries-1.21.1-4.1.6-neoforge.jar",
       "side": "common",
-      "path": "mods/common/supplementaries-1.21.1-4.1.4-neoforge.jar",
-      "size": 13944698,
-      "sha1": "61932662ec2d95634a7685543a58b2cc99125e11"
+      "path": "mods/common/supplementaries-1.21.1-4.1.6-neoforge.jar",
+      "size": 13947761,
+      "sha1": "be89c538c4509a03ec82989119dd0109094a0f04"
     },
     {
-      "name": "surveyor-1.1.2+1.21.jar",
+      "name": "surveyor-1.2.4+1.21.jar",
       "side": "common",
-      "path": "mods/common/surveyor-1.1.2+1.21.jar",
-      "size": 585958,
-      "sha1": "979447efc95f7a4caf6da244a6cb50b1d24c1109"
+      "path": "mods/common/surveyor-1.2.4+1.21.jar",
+      "size": 602264,
+      "sha1": "77e9d3996c11eed104fe224c3ba706be1c759303"
     },
     {
       "name": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
@@ -873,11 +929,11 @@
       "sha1": "744394d979b422be560babf9df7a6800ede9ac5b"
     },
     {
-      "name": "tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar",
+      "name": "tiny_takeover_backport-neoforge-1.21.1-1.8.4.jar",
       "side": "common",
-      "path": "mods/common/tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar",
-      "size": 2252763,
-      "sha1": "a0bff1662e503b8526262261688b9abc808f8676"
+      "path": "mods/common/tiny_takeover_backport-neoforge-1.21.1-1.8.4.jar",
+      "size": 2255313,
+      "sha1": "f063e6fe424e236c4807bd4d2ecbd61cd55f2f08"
     },
     {
       "name": "unraveling_spells-1.21.1-1.3.0b.jar",
@@ -885,6 +941,20 @@
       "path": "mods/common/unraveling_spells-1.21.1-1.3.0b.jar",
       "size": 517661,
       "sha1": "c005a527ff1b16b9bb6eb0f235972167b70d675e"
+    },
+    {
+      "name": "valhelsia_core-neoforge-1.21.1-1.1.4.jar",
+      "side": "common",
+      "path": "mods/common/valhelsia_core-neoforge-1.21.1-1.1.4.jar",
+      "size": 181220,
+      "sha1": "018cfbf150953b9f23923e6d6c760f102583b28f"
+    },
+    {
+      "name": "valhelsia_structures-neoforge-1.21.1-1.1.2.jar",
+      "side": "common",
+      "path": "mods/common/valhelsia_structures-neoforge-1.21.1-1.1.2.jar",
+      "size": 2338805,
+      "sha1": "415a94a1400ea57d60f61f86de21b67af0225a69"
     },
     {
       "name": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
@@ -901,11 +971,11 @@
       "sha1": "e4f65f924b623c7b3fddb89a81351acdb7686372"
     },
     {
-      "name": "voicechat-neoforge-1.21.1-2.6.23.jar",
+      "name": "voicechat-neoforge-1.21.1-2.6.28.jar",
       "side": "common",
-      "path": "mods/common/voicechat-neoforge-1.21.1-2.6.23.jar",
-      "size": 4921425,
-      "sha1": "e089e5e0499b59f870a0bf91d331e33f25feb0da"
+      "path": "mods/common/voicechat-neoforge-1.21.1-2.6.28.jar",
+      "size": 4936883,
+      "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be"
     },
     {
       "name": "wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
@@ -913,6 +983,13 @@
       "path": "mods/common/wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
       "size": 227644,
       "sha1": "ef3c04ccf5291dea85de27730b08091a19b587a3"
+    },
+    {
+      "name": "web-1.0.4-1.21.1.jar",
+      "side": "common",
+      "path": "mods/common/web-1.0.4-1.21.1.jar",
+      "size": 236021,
+      "sha1": "3fc491273eea07f808453b34523482bf5d51f445"
     },
     {
       "name": "wizards-neoforge-3.1.3+1.21.1.jar",
@@ -985,11 +1062,11 @@
       "sha1": "01821a56c8f4fa65d7cda580a61a9df624e305cb"
     },
     {
-      "name": "wtvanilla-1.4.9.jar",
+      "name": "wtvanilla-1.5.1.jar",
       "side": "common",
-      "path": "mods/common/wtvanilla-1.4.9.jar",
-      "size": 1147479,
-      "sha1": "2d897da8cb46a4040616da53646c20c0cec0c86a"
+      "path": "mods/common/wtvanilla-1.5.1.jar",
+      "size": 1122564,
+      "sha1": "6f31628910e95ee9bac5b8138978368bdfb9ac85"
     },
     {
       "name": "wtvillagers-1.2.3.jar",
@@ -1062,11 +1139,18 @@
       "sha1": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8"
     },
     {
-      "name": "handson_vanilla-neoforge-1.21.1-1.2.8.jar",
+      "name": "handson_vanilla-neoforge-1.21.1-1.4.1.jar",
       "side": "client",
-      "path": "mods/client/handson_vanilla-neoforge-1.21.1-1.2.8.jar",
-      "size": 676336,
-      "sha1": "6532cd1f5f9de585e17565a694aa53ec1782ba4b"
+      "path": "mods/client/handson_vanilla-neoforge-1.21.1-1.4.1.jar",
+      "size": 878008,
+      "sha1": "47f10e15f2fccd3ab698d48ad8376c8c8ff90cd8"
+    },
+    {
+      "name": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "side": "client",
+      "path": "mods/client/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "size": 212936,
+      "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b"
     },
     {
       "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -1076,6 +1160,13 @@
       "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885"
     },
     {
+      "name": "LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
+      "size": 432506,
+      "sha1": "7f3963c6031fdbcd80742de2b06c0de55757f2d6"
+    },
+    {
       "name": "moreculling-neoforge-1.21.1-1.0.11.jar",
       "side": "client",
       "path": "mods/client/moreculling-neoforge-1.21.1-1.0.11.jar",
@@ -1083,11 +1174,25 @@
       "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7"
     },
     {
+      "name": "Prism-1.21.1-neoforge-1.0.11.jar",
+      "side": "client",
+      "path": "mods/client/Prism-1.21.1-neoforge-1.0.11.jar",
+      "size": 62031,
+      "sha1": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f"
+    },
+    {
       "name": "punchy-3.2c-neoforge-1.21.1.jar",
       "side": "client",
       "path": "mods/client/punchy-3.2c-neoforge-1.21.1.jar",
       "size": 4196618,
       "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be"
+    },
+    {
+      "name": "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+      "size": 381204,
+      "sha1": "bddbccd689529f7f7ab04479e62c5e09b0be6be5"
     },
     {
       "name": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
@@ -1104,13 +1209,6 @@
       "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
     },
     {
-      "name": "LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
-      "side": "client",
-      "path": "mods/client/LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
-      "size": 432506,
-      "sha1": "7f3963c6031fdbcd80742de2b06c0de55757f2d6"
-    },
-    {
       "name": "stendhal-1.4.1-1.21.jar",
       "side": "client",
       "path": "mods/client/stendhal-1.4.1-1.21.jar",
@@ -1125,11 +1223,67 @@
       "sha1": "c2608c4405b01ea0ef7fc3cf7f76e22dc718b735"
     },
     {
+      "name": "sarosdiscordwebhook-1.0-1.21.1-NeoForge.jar",
+      "side": "server",
+      "path": "mods/server/sarosdiscordwebhook-1.0-1.21.1-NeoForge.jar",
+      "size": 19619,
+      "sha1": "d732b404254c4c63a20d326fec7c75e2bbdbfae6"
+    },
+    {
       "name": "ArmoredArms-v1.1.1-1.21.1-neoforge-release.jar",
       "side": "optional",
       "path": "mods/optional/ArmoredArms-v1.1.1-1.21.1-neoforge-release.jar",
       "size": 349022,
       "sha1": "b33644a58557260409466c112ded9b7448219707"
+    },
+    {
+      "name": "EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
+      "side": "optional",
+      "path": "mods/optional/EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
+      "size": 35691,
+      "sha1": "fff2c71ff62d7c74bf9e73754536706cdf4893d1"
+    },
+    {
+      "name": "Flashback-0.39.10-for-MC1.21.1.jar",
+      "side": "optional",
+      "path": "mods/optional/Flashback-0.39.10-for-MC1.21.1.jar",
+      "size": 210786498,
+      "sha1": "3705800d44eddbb417d8ca741116883525fbb3b2"
+    },
+    {
+      "name": "flashback_neoforge_fixed-1.0.26.jar",
+      "side": "optional",
+      "path": "mods/optional/flashback_neoforge_fixed-1.0.26.jar",
+      "size": 393110,
+      "sha1": "2c358b4e95fb59f1c2760ca4814a5c549e34eeb6"
+    },
+    {
+      "name": "jacaranda-1.2.0-neoforge-1.21.1.jar",
+      "side": "optional",
+      "path": "mods/optional/jacaranda-1.2.0-neoforge-1.21.1.jar",
+      "size": 1217756,
+      "sha1": "64b3aaaad29e9cfd41f57379c0b0db9fb8c34519"
+    },
+    {
+      "name": "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "side": "optional",
+      "path": "mods/optional/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "size": 81808,
+      "sha1": "e7d3b66f3afe115c709749739f26f807ca8e827b"
+    },
+    {
+      "name": "ltxec-neoforge-1.0.1.jar",
+      "side": "optional",
+      "path": "mods/optional/ltxec-neoforge-1.0.1.jar",
+      "size": 33106,
+      "sha1": "10b89837d7031ddf65543f621a58092795e3bc9d"
+    },
+    {
+      "name": "Perception-NEOFORGE-0.2.1+1.21.1.jar",
+      "side": "optional",
+      "path": "mods/optional/Perception-NEOFORGE-0.2.1+1.21.1.jar",
+      "size": 78664,
+      "sha1": "ea6d1403c8bc5cdda2727c1a90b29284c0ed653a"
     },
     {
       "name": "Puberty-neoforge-1.21.1-1.5.jar",
@@ -1144,13 +1298,7 @@
       "path": "mods/optional/purescale-normal-neoforge-mc1.21.1-1.3.5.jar",
       "size": 381071,
       "sha1": "3ec3764171a28b8b65a8efa3effeb8e3a88a9426"
-    },
-    {
-      "name": "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
-      "side": "client",
-      "path": "mods/client/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
-      "size": 381204,
-      "sha1": "bddbccd689529f7f7ab04479e62c5e09b0be6be5"
     }
-  ]
+  ],
+  "generated": "2026-12-16T06:32:50.3681830Z"
 }

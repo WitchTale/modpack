@@ -1,0 +1,43 @@
+[tickets]
+	#Enable/disable the ticket system
+	enabled = true
+	#List of available ticket categories. Shown to players when using /ticket
+	categories = ["Bug", "Player Report", "Staff Request", "Other"]
+	#Discord webhook URL to post ticket notifications to
+	discordWebhookUrl = ""
+	#Required vanilla permission level to use /ticket (0-4). 0 = everyone, 2 = command blocks/moderators, 4 = admins.
+	# Default: 0
+	# Range: 0 ~ 4
+	commandPermissionLevel = 0
+	#How long a pending ticket session (after selecting category) lasts before expiring, in seconds (for future multi-step flow)
+	# Default: 120
+	# Range: 10 ~ 3600
+	inputTimeoutSeconds = 120
+	#If true and players use the 2-step flow, the /ticket reason text will not be broadcast as normal chat (reason is only sent to Discord). This only affects flows that use chat capture; the default implementation uses /ticket reason and does not intercept chat.
+	hideReasonInChat = true
+	#Discord message template used as the embed description. Placeholders: {player}, {uuid}, {category}, {reason}, {dimension}, {x}, {y}, {z}
+	messageTemplate = """
+New ticket from {player} [{uuid}]
+Category: {category}
+Reason: {reason}
+Location: {dimension} @ {x},{y},{z}"""
+	#Embed color as hex string, e.g. #5865F2
+	embedColorHex = "#5865F2"
+
+	[tickets.messages]
+		#Message shown to player when ticket submission succeeds. Placeholders: {category}, {reason}
+		successSubmitted = "Ticket submitted. Thank you!"
+		#Error when the provided category is invalid
+		errorInvalidCategory = "Invalid category. Use /ticket <category> <reason...>"
+		#Error when the reason is not provided
+		errorMissingReason = "Please provide a reason after the category."
+		#Error when the Discord webhook URL is not configured on the server
+		errorWebhookNotConfigured = "Ticket system is not configured. Missing Discord webhook URL."
+		#Error when a non-player (e.g., console) tries to use the command
+		errorOnlyPlayers = "Only players can create tickets."
+		#Usage/help message shown on bare /ticket. Placeholders: {categories}
+		usageHelp = "Usage: /ticket <category> <reason...>. Categories: {categories}"
+		#Error when no categories are configured on the server
+		errorNoCategories = "No categories configured."
+		#Error when sending to Discord fails
+		errorSendFailed = "Failed to send ticket. Please contact staff."

@@ -7,7 +7,7 @@
 	#ISS spell power gained per 1.0 of a spell_power school attribute
 	# Default: 0.05
 	# Range: 0.0 ~ 100.0
-	powerCoef = 0.05
+	powerCoef = 0.035
 	#ISS cast_time_reduction gained per percentage point of spell_power:haste
 	# Default: 0.01
 	# Range: 0.0 ~ 100.0
@@ -23,7 +23,7 @@
 	#Upper bound of the total irons_spellbooks:cooldown_reduction value (1.0 = none, 1.45 = 45% shorter cooldowns). Excess from gear and jewelry is cut by a transient modifier
 	# Default: 1.45
 	# Range: 1.0 ~ 2.0
-	maxCooldownReduction = 1.45
+	maxCooldownReduction = 1.4
 
 [crit]
 	enabled = true
@@ -34,11 +34,11 @@
 	#Upper bound of the crit multiplier
 	# Default: 2.15
 	# Range: 1.0 ~ 100.0
-	maxMultiplier = 2.15
+	maxMultiplier = 2.0
 	#Multiplier on spell_power:critical_chance (attribute is in percentage points, 105 = 5%)
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
-	chanceCoef = 1.0
+	chanceCoef = 0.8
 	#Multiplier on the bonus of spell_power:critical_damage above its innate 150 (attribute is in percentage points)
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
