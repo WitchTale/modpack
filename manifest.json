@@ -2,11 +2,11 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-17T13:04:18.0000000Z",
+  "updatedAt": "2026-12-17T13:40:53.0000000Z",
   "counts": {
-    "total": 202,
+    "total": 201,
     "common": 160,
-    "client": 29,
+    "client": 28,
     "server": 3,
     "optional": 10
   },
@@ -1151,13 +1151,6 @@
       "path": "mods/client/cinematiczoom-tix-2.0.0.jar",
       "size": 23187,
       "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef"
-    },
-    {
-      "name": "cullparticles-neoforge-1.21-1.0.0.jar",
-      "side": "client",
-      "path": "mods/client/cullparticles-neoforge-1.21-1.0.0.jar",
-      "size": 13126,
-      "sha1": "794daa696ee722ceac8230005103413c26f2a1e8"
     },
     {
       "name": "dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar",
