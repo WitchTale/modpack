@@ -1,6 +1,13 @@
 name: Sync Server Mods to BisectHosting (SFTP)
 
 on:
+  push:
+    paths:
+      - 'mods/**'
+      - 'kubejs/**'
+      - 'config/**'
+      - 'defaultconfigs/**'
+      - '.github/workflows/sync-server-mods.yml'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -159,6 +166,224 @@ jobs:
                       sf.write(f"- **Excluded (client-only + optional)**: {client_count + optional_count}\n")
 
               print(f"Done: +{len(uploaded)} ~{len(updated)} -{len(deleted)} ={len(unchanged)}")
+          finally:
+              sftp.close()
+              transport.close()
+          PY
+
+      - name: Sync kubejs, defaultconfigs and config via SFTP
+        env:
+          SFTP_HOST: ${{ secrets.BISECT_SFTP_HOST }}
+          SFTP_PORT: ${{ secrets.BISECT_SFTP_PORT }}
+          SFTP_USER: ${{ secrets.BISECT_SFTP_USER }}
+          SFTP_PASSWORD: ${{ secrets.BISECT_SFTP_PASSWORD }}
+          SFTP_MODS_DIR: ${{ secrets.BISECT_MODS_DIR }}
+          SFTP_SERVER_ROOT: ${{ secrets.BISECT_SERVER_ROOT }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import posixpath
+          import stat
+          import sys
+          from pathlib import Path
+          import paramiko
+
+          host = os.environ.get("SFTP_HOST", "").strip()
+          port = int(os.environ.get("SFTP_PORT", "2022").strip() or "2022")
+          user = os.environ.get("SFTP_USER", "").strip()
+          password = os.environ.get("SFTP_PASSWORD", "")
+          remote_mods_dir = (os.environ.get("SFTP_MODS_DIR", "") or "/mods").strip() or "/mods"
+          dry_run = os.environ.get("DRY_RUN", "false").lower() == "true"
+
+          server_root = os.environ.get("SFTP_SERVER_ROOT", "").strip()
+          if not server_root:
+              mods_dir = remote_mods_dir.rstrip("/")
+              if mods_dir.endswith("/mods"):
+                  server_root = posixpath.dirname(mods_dir) or "/"
+              else:
+                  server_root = "/"
+          server_root = "/" + server_root.strip("/") if server_root.strip("/") else "/"
+
+          if not host or not user or not password:
+              print("::error::BISECT_SFTP_HOST, BISECT_SFTP_USER, or BISECT_SFTP_PASSWORD secret is not configured.")
+              sys.exit(1)
+
+          KUBEJS_SUBDIRS = ("server_scripts", "startup_scripts", "data")
+          EXCLUDED_NAMES = {"sarosdiscordwebhook-common.toml", "password.txt"}
+          EXCLUDED_DIRS = {"presets"}
+
+          def sha1_file(path: Path) -> str:
+              h = hashlib.sha1()
+              with path.open("rb") as f:
+                  for chunk in iter(lambda: f.read(65536), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          def collect_files(local_root: Path) -> dict[str, tuple[Path, str, int]]:
+              found: dict[str, tuple[Path, str, int]] = {}
+              if not local_root.is_dir():
+                  return found
+              for p in sorted(local_root.rglob("*")):
+                  if not p.is_file():
+                      continue
+                  rel = p.relative_to(local_root)
+                  parts = rel.parts
+                  if any(part in EXCLUDED_DIRS for part in parts[:-1]):
+                      continue
+                  name = p.name.lower()
+                  if name in EXCLUDED_NAMES or name.startswith("web_server"):
+                      continue
+                  key = rel.as_posix()
+                  found[key] = (p, sha1_file(p), p.stat().st_size)
+              return found
+
+          def collect_kubejs(local_kubejs: Path) -> dict[str, tuple[Path, str, int]]:
+              found: dict[str, tuple[Path, str, int]] = {}
+              for sub in KUBEJS_SUBDIRS:
+                  sub_root = local_kubejs / sub
+                  for key, info in collect_files(sub_root).items():
+                      found[f"{sub}/{key}"] = info
+              return found
+
+          def ensure_dir(sftp, path: str) -> None:
+              current = ""
+              for part in [p for p in path.split("/") if p]:
+                  current += "/" + part
+                  try:
+                      sftp.stat(current)
+                  except FileNotFoundError:
+                      sftp.mkdir(current)
+
+          def list_remote_files(sftp, remote_root: str) -> dict[str, int]:
+              result: dict[str, int] = {}
+              try:
+                  root_attr = sftp.stat(remote_root)
+              except FileNotFoundError:
+                  return result
+              if not stat.S_ISDIR(root_attr.st_mode):
+                  return result
+
+              def walk(directory: str, prefix: str) -> None:
+                  try:
+                      entries = sftp.listdir_attr(directory)
+                  except FileNotFoundError:
+                      return
+                  for entry in entries:
+                      rel = f"{prefix}{entry.filename}"
+                      full = posixpath.join(directory, entry.filename)
+                      if stat.S_ISDIR(entry.st_mode):
+                          walk(full, rel + "/")
+                      elif stat.S_ISREG(entry.st_mode):
+                          result[rel] = entry.st_size
+
+              walk(remote_root, "")
+              return result
+
+          remote_state_path = posixpath.join(server_root, ".witchtale-tree-sync-state.json")
+
+          transport = paramiko.Transport((host, port))
+          transport.connect(username=user, password=password)
+          sftp = paramiko.SFTPClient.from_transport(transport)
+
+          try:
+              prev_hashes: dict[str, str] = {}
+              try:
+                  with sftp.open(remote_state_path, "r") as f:
+                      prev_hashes = json.loads(f.read().decode("utf-8"))
+              except Exception:
+                  prev_hashes = {}
+
+              new_hashes: dict[str, str] = dict(prev_hashes)
+
+              trees = [
+                  ("kubejs", collect_kubejs(Path("kubejs")), posixpath.join(server_root, "kubejs"), True),
+                  ("defaultconfigs", collect_files(Path("defaultconfigs")), posixpath.join(server_root, "defaultconfigs"), False),
+                  ("config", collect_files(Path("config")), posixpath.join(server_root, "config"), False),
+              ]
+
+              totals = {"uploaded": 0, "updated": 0, "deleted": 0, "unchanged": 0, "skipped": 0}
+              summary_lines: list[str] = []
+
+              for label, desired, remote_root, allow_delete in trees:
+                  remote_files: dict[str, int] = {}
+                  if label == "kubejs":
+                      for sub in KUBEJS_SUBDIRS:
+                          sub_remote = posixpath.join(remote_root, sub)
+                          for rel, size in list_remote_files(sftp, sub_remote).items():
+                              remote_files[f"{sub}/{rel}"] = size
+                  else:
+                      remote_files = list_remote_files(sftp, remote_root)
+
+                  uploaded: list[str] = []
+                  updated: list[str] = []
+                  unchanged: list[str] = []
+                  deleted: list[str] = []
+
+                  if not desired:
+                      print(f"  ! {label}: no local files to sync (skipping without deleting remote)")
+                      totals["skipped"] += 1
+                      summary_lines.append(f"- **{label}**: skipped (nothing local)")
+                      continue
+
+                  if not dry_run:
+                      ensure_dir(sftp, remote_root)
+
+                  for rel, (local_path, sha1, size) in sorted(desired.items()):
+                      remote_path = posixpath.join(remote_root, rel)
+                      state_key = f"{label}/{rel}"
+                      if rel not in remote_files:
+                          print(f"  + UPLOAD [{label}] {rel} ({size} B)")
+                          if not dry_run:
+                              ensure_dir(sftp, posixpath.dirname(remote_path))
+                              sftp.put(str(local_path), remote_path)
+                          uploaded.append(rel)
+                      elif remote_files[rel] != size or (state_key in prev_hashes and prev_hashes[state_key] != sha1):
+                          print(f"  ~ UPDATE [{label}] {rel} ({remote_files[rel]} B -> {size} B)")
+                          if not dry_run:
+                              sftp.put(str(local_path), remote_path)
+                          updated.append(rel)
+                      else:
+                          unchanged.append(rel)
+                      new_hashes[state_key] = sha1
+
+                  if allow_delete:
+                      for rel in sorted(remote_files.keys()):
+                          if rel not in desired:
+                              print(f"  - DELETE [{label}] {rel}")
+                              if not dry_run:
+                                  sftp.remove(posixpath.join(remote_root, rel))
+                              deleted.append(rel)
+                              new_hashes.pop(f"{label}/{rel}", None)
+
+                  totals["uploaded"] += len(uploaded)
+                  totals["updated"] += len(updated)
+                  totals["deleted"] += len(deleted)
+                  totals["unchanged"] += len(unchanged)
+                  print(f"{label}: +{len(uploaded)} ~{len(updated)} -{len(deleted)} ={len(unchanged)}")
+                  summary_lines.append(
+                      f"- **{label}**: +{len(uploaded)} uploaded, ~{len(updated)} updated, "
+                      f"-{len(deleted)} deleted, ={len(unchanged)} unchanged"
+                  )
+
+              if not dry_run:
+                  with sftp.open(remote_state_path, "w") as f:
+                      f.write(json.dumps(new_hashes, indent=2).encode("utf-8"))
+
+              summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+              if summary_path:
+                  with open(summary_path, "a", encoding="utf-8") as sf:
+                      sf.write(f"### BisectHosting Trees Sync ({'DRY RUN' if dry_run else 'APPLIED'})\n\n")
+                      for line in summary_lines:
+                          sf.write(line + "\n")
+                      sf.write(f"- **Excluded secrets/configs**: {', '.join(sorted(EXCLUDED_NAMES))}; dirs: {', '.join(sorted(EXCLUDED_DIRS))}\n")
+
+              print(
+                  f"Trees done: +{totals['uploaded']} ~{totals['updated']} "
+                  f"-{totals['deleted']} ={totals['unchanged']}"
+              )
           finally:
               sftp.close()
               transport.close()

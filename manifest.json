@@ -2,11 +2,11 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-16T11:21:17.0000000Z",
+  "updatedAt": "2026-12-17T03:30:05.0334740Z",
   "counts": {
     "total": 197,
-    "common": 158,
-    "client": 26,
+    "common": 157,
+    "client": 27,
     "server": 3,
     "optional": 10
   },
@@ -192,13 +192,6 @@
       "path": "mods/common/campfire_creations-1.0.1-for-neoforge-1.21.1.jar",
       "size": 107604,
       "sha1": "e8532e4814a982c9ebffcacc5793d30f48e826fb"
-    },
-    {
-      "name": "cinematiczoom-tix-2.0.0.jar",
-      "side": "common",
-      "path": "mods/common/cinematiczoom-tix-2.0.0.jar",
-      "size": 23187,
-      "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef"
     },
     {
       "name": "cloth-config-15.0.166-neoforge.jar",
@@ -1023,15 +1016,15 @@
       "name": "wtorigins-1.1.6.jar",
       "side": "common",
       "path": "mods/common/wtorigins-1.1.6.jar",
-      "size": 244925,
-      "sha1": "a01e1a20c9bbd7863e07ecfd8eaf9c07c4e83e6b"
+      "size": 245397,
+      "sha1": "f3f73ab5bc53bf5322556dccbde58c12ce97176a"
     },
     {
       "name": "wtpack-1.1.1.jar",
       "side": "common",
       "path": "mods/common/wtpack-1.1.1.jar",
-      "size": 1231587,
-      "sha1": "0c2810d8631a9ed3334aa81c5f55423da5e69c23"
+      "size": 1141866,
+      "sha1": "3ad4150d01538d76dfa98ca10f81da2291a238bd"
     },
     {
       "name": "wtsatchel-1.0.0.jar",
@@ -1044,8 +1037,8 @@
       "name": "wtskins-1.0.0.jar",
       "side": "common",
       "path": "mods/common/wtskins-1.0.0.jar",
-      "size": 156124,
-      "sha1": "02e5f1d323bcd103e49fed399c28dcd1ffdc9385"
+      "size": 156173,
+      "sha1": "653d33753a88f4c244b9c1f0e0132b120d3bae6f"
     },
     {
       "name": "wtsouls-1.1.2.jar",
@@ -1072,15 +1065,15 @@
       "name": "wtvanilla-1.5.2.jar",
       "side": "common",
       "path": "mods/common/wtvanilla-1.5.2.jar",
-      "size": 1125592,
-      "sha1": "2701ffbec3bf03dc441bab9479803edb628bed3c"
+      "size": 1137296,
+      "sha1": "3aef462b01ea0a51f403acdaffb94484224dec5e"
     },
     {
       "name": "wtvillagers-1.2.3.jar",
       "side": "common",
       "path": "mods/common/wtvillagers-1.2.3.jar",
-      "size": 394615,
-      "sha1": "b92a4caa2dc72ad6bc07f133b080857666ed0495"
+      "size": 395614,
+      "sha1": "d3092eb1c2e96bfe115d1d396b3a036ec3861ea2"
     },
     {
       "name": "xercamusic-neoforge-1.21.1-2.0.0.jar",
@@ -1123,6 +1116,13 @@
       "path": "mods/client/antique-atlas-3.1.2+1.21.jar",
       "size": 891461,
       "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72"
+    },
+    {
+      "name": "cinematiczoom-tix-2.0.0.jar",
+      "side": "client",
+      "path": "mods/client/cinematiczoom-tix-2.0.0.jar",
+      "size": 23187,
+      "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef"
     },
     {
       "name": "drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar",

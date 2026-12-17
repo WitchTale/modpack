@@ -178,6 +178,14 @@
         "supplementaries:wrench",
         "supplementaries:quiver"
       ]
+    },
+    {
+      "comment": "Runes — legacy-камни *_stone заменены рунами Iron's Spells, скрываем из креатив-вкладок",
+      "tab": "*",
+      "mode": "remove",
+      "items": [
+        "runes:*_stone"
+      ]
     }
   ]
 }

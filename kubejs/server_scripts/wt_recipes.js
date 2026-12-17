@@ -1,4 +1,4 @@
-// Witch Tale: рецепты и исправления тегов для активной сборки (143 мода).
+// Witch Tale: рецепты и исправления тегов для актуальной сборки Witch Tale.
 const DIO_NETHER_ORES = [
   { type: 'coal', ore: 'dio_nether_ore:nether_coal_ore', nugget: 'dio_extended_resources:coal_nugget' },
   { type: 'copper', ore: 'dio_nether_ore:nether_copper_ore', nugget: 'dio_extended_resources:copper_nugget' },

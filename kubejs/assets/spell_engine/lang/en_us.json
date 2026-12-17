@@ -1,6 +1,8 @@
 {
   "curios.identifier.spell_book": "Skill Book (Combat)",
+  "curios.modifiers.spell_book": "When equipped in the Skill Book slot:",
   "item.spell_engine.spell_book": "Skill Book",
   "spell.tooltip.container.access.spell": "Uses skills from equipped Skill Book",
-  "spell.tooltip.container.access.archery": "Uses archery skills from equipped Skill Book"
+  "spell.tooltip.container.access.archery": "Uses archery skills from equipped Skill Book",
+  "block.spell_engine.spell_binding.description": "Use this to create and fill a Skill Book."
 }

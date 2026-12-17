@@ -1,0 +1,7 @@
+# Secrets & local-only files
+password.txt
+ai_secret.json
+web_server*.json
+cheat_presets.json
+presets/
+*.env

@@ -1,4 +1,6 @@
 {
   "curios.identifier.spellbook": "Spellbook (Magic)",
-  "curios.identifier.spell_book": "Skill Book (Combat)"
+  "curios.modifiers.spellbook": "When equipped in the Spellbook slot:",
+  "curios.identifier.spell_book": "Skill Book (Combat)",
+  "curios.modifiers.spell_book": "When equipped in the Skill Book slot:"
 }

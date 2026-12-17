@@ -1,6 +1,7 @@
 [tickets]
 	#Enable/disable the ticket system
-	enabled = true
+	# Disabled until a Discord webhook URL is configured below (otherwise /ticket fails with missing URL)
+	enabled = false
 	#List of available ticket categories. Shown to players when using /ticket
 	categories = ["Bug", "Player Report", "Staff Request", "Other"]
 	#Discord webhook URL to post ticket notifications to
