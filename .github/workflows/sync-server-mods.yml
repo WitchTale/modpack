@@ -29,6 +29,8 @@ jobs:
     steps:
       - name: Checkout modpack
         uses: actions/checkout@v4
+        with:
+          lfs: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -85,7 +87,13 @@ jobs:
                   continue
               for p in sorted(cat_dir.glob("*.jar")):
                   if p.is_file():
-                      desired[p.name] = (p, sha1_file(p), p.stat().st_size, category)
+                      size = p.stat().st_size
+                      if size < 1024:
+                          head = p.read_bytes()[:64]
+                          if head.startswith(b"version https://git-lfs.github.com"):
+                              print(f"::error::{p} is an un-fetched Git LFS pointer ({size} B)! Ensure actions/checkout has lfs: true.")
+                              sys.exit(1)
+                      desired[p.name] = (p, sha1_file(p), size, category)
 
           client_count = len(list((Path("mods") / "client").glob("*.jar"))) if (Path("mods") / "client").is_dir() else 0
           optional_count = len(list((Path("mods") / "optional").glob("*.jar"))) if (Path("mods") / "optional").is_dir() else 0
