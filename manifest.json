@@ -2,7 +2,7 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-17T13:40:53.0000000Z",
+  "updatedAt": "2026-12-17T15:44:19.0000000Z",
   "counts": {
     "total": 201,
     "common": 160,
@@ -1023,8 +1023,8 @@
       "name": "wtchat-1.0.0.jar",
       "side": "common",
       "path": "mods/common/wtchat-1.0.0.jar",
-      "size": 245742,
-      "sha1": "75318cb152416137d5ac1d6a21e44a19d6486847"
+      "size": 246374,
+      "sha1": "8b06387347655ebedfe4cecb3669286444e41166"
     },
     {
       "name": "wtcore-1.0.0.jar",
@@ -1044,8 +1044,8 @@
       "name": "wtpack-1.1.1.jar",
       "side": "common",
       "path": "mods/common/wtpack-1.1.1.jar",
-      "size": 1147472,
-      "sha1": "ed88f8d76e9f8a1f135fdfba8b09dced5282a591"
+      "size": 1148507,
+      "sha1": "ec565d58af274452d2e5c74da9021b466e2f7578"
     },
     {
       "name": "wtsatchel-1.0.0.jar",
@@ -1058,8 +1058,8 @@
       "name": "wtskins-1.0.0.jar",
       "side": "common",
       "path": "mods/common/wtskins-1.0.0.jar",
-      "size": 156173,
-      "sha1": "653d33753a88f4c244b9c1f0e0132b120d3bae6f"
+      "size": 156801,
+      "sha1": "f8dbeb6ec0a32a1074eecbfc890ecadc42dcdeec"
     },
     {
       "name": "wtsouls-1.1.2.jar",
@@ -1086,15 +1086,15 @@
       "name": "wtvanilla-1.5.2.jar",
       "side": "common",
       "path": "mods/common/wtvanilla-1.5.2.jar",
-      "size": 1143458,
-      "sha1": "c0ee5105150db826d41a2448f0d14181f31df67d"
+      "size": 1143654,
+      "sha1": "fcf259f3370344d29679d340a4895b6741798de7"
     },
     {
       "name": "wtvillagers-1.2.3.jar",
       "side": "common",
       "path": "mods/common/wtvillagers-1.2.3.jar",
-      "size": 397011,
-      "sha1": "82c0fdf5381e9b47af7b232b833cfefbd682dc33"
+      "size": 397355,
+      "sha1": "c21860d6ba8a76fe7ad78884eddf45df31ad7cf0"
     },
     {
       "name": "xercamusic-neoforge-1.21.1-2.0.0.jar",
