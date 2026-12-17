@@ -2,11 +2,11 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-17T15:44:19.0000000Z",
+  "updatedAt": "2026-12-17T18:21:59.0000000Z",
   "counts": {
-    "total": 201,
+    "total": 203,
     "common": 160,
-    "client": 28,
+    "client": 30,
     "server": 3,
     "optional": 10
   },
@@ -1044,8 +1044,8 @@
       "name": "wtpack-1.1.1.jar",
       "side": "common",
       "path": "mods/common/wtpack-1.1.1.jar",
-      "size": 1148507,
-      "sha1": "ec565d58af274452d2e5c74da9021b466e2f7578"
+      "size": 1148529,
+      "sha1": "4cfa16dac9edb9fe00d9fd6b0c0c3fce1b4963b9"
     },
     {
       "name": "wtsatchel-1.0.0.jar",
@@ -1065,8 +1065,8 @@
       "name": "wtsouls-1.1.2.jar",
       "side": "common",
       "path": "mods/common/wtsouls-1.1.2.jar",
-      "size": 267578,
-      "sha1": "b9303a3be1a197c3146f2666486338aad8bd33d4"
+      "size": 267621,
+      "sha1": "a3fd988bc133edc5693ba1582004cf559ffb19d2"
     },
     {
       "name": "wtspellscompat-1.1.2.jar",
@@ -1151,6 +1151,20 @@
       "path": "mods/client/cinematiczoom-tix-2.0.0.jar",
       "size": 23187,
       "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef"
+    },
+    {
+      "name": "colorwheel-neoforge-1.3.3+mc1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/colorwheel-neoforge-1.3.3+mc1.21.1.jar",
+      "size": 514652,
+      "sha1": "e23a8b2ca78420b438d48a945c9e9e5ae4351f65"
+    },
+    {
+      "name": "colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar",
+      "side": "client",
+      "path": "mods/client/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar",
+      "size": 210569,
+      "sha1": "0e63780e5b8af294bf58609ac866b9866ab9537b"
     },
     {
       "name": "dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar",

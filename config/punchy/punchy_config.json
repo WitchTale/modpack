@@ -33,7 +33,7 @@
   "enableSweat": true,
   "enableBurn": true,
   "enableParticles": true,
-  "enableModelPartsGlow": true,
+  "enableModelPartsGlow": false,
   "enableBlurGlowAtDark": false,
   "firstPersonModelHideEnabled": true,
   "firstPersonModelHidePitch": 60.0,
