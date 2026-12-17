@@ -2,13 +2,13 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-17T05:49:25.0000000Z",
+  "updatedAt": "2026-12-17T13:04:18.0000000Z",
   "counts": {
-    "common": 158,
-    "client": 26,
+    "total": 202,
+    "common": 160,
+    "client": 29,
     "server": 3,
-    "optional": 10,
-    "total": 197
+    "optional": 10
   },
   "mods": [
     {
@@ -24,6 +24,13 @@
       "path": "mods/common/addonslib-neoforge-1.21.1-1.14.jar",
       "size": 131893,
       "sha1": "9f4eae06f0b713ed73cfcae03c668fb5b289e020"
+    },
+    {
+      "name": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "side": "common",
+      "path": "mods/common/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "size": 573753,
+      "sha1": "216772b6278e0d99208517a9207721318903f1e5"
     },
     {
       "name": "another_furniture-neoforge-4.0.3.jar",
@@ -199,6 +206,13 @@
       "path": "mods/common/cloth-config-15.0.166-neoforge.jar",
       "size": 1164704,
       "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28"
+    },
+    {
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "side": "common",
+      "path": "mods/common/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "size": 18382,
+      "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c"
     },
     {
       "name": "configurable-3.5.3+1.21.1-neoforge.jar",
@@ -1009,15 +1023,15 @@
       "name": "wtchat-1.0.0.jar",
       "side": "common",
       "path": "mods/common/wtchat-1.0.0.jar",
-      "size": 242897,
-      "sha1": "bd985191cb61cdccb600fa255fe120682b36d152"
+      "size": 245742,
+      "sha1": "75318cb152416137d5ac1d6a21e44a19d6486847"
     },
     {
       "name": "wtcore-1.0.0.jar",
       "side": "common",
       "path": "mods/common/wtcore-1.0.0.jar",
-      "size": 226019,
-      "sha1": "02dbf43bcc4a31ee39b3b440aadeec203e7ca08e"
+      "size": 227137,
+      "sha1": "bcfeae2466c22797f57b5a902150c0297f4a45e0"
     },
     {
       "name": "wtorigins-1.1.6.jar",
@@ -1030,15 +1044,15 @@
       "name": "wtpack-1.1.1.jar",
       "side": "common",
       "path": "mods/common/wtpack-1.1.1.jar",
-      "size": 1141866,
-      "sha1": "3ad4150d01538d76dfa98ca10f81da2291a238bd"
+      "size": 1147472,
+      "sha1": "ed88f8d76e9f8a1f135fdfba8b09dced5282a591"
     },
     {
       "name": "wtsatchel-1.0.0.jar",
       "side": "common",
       "path": "mods/common/wtsatchel-1.0.0.jar",
-      "size": 71064,
-      "sha1": "aeaa3d1345e8367e8857324525fc91969dc5e896"
+      "size": 72062,
+      "sha1": "3d4ed9ba94bd445808efef05205a3c896b0122ae"
     },
     {
       "name": "wtskins-1.0.0.jar",
@@ -1051,15 +1065,15 @@
       "name": "wtsouls-1.1.2.jar",
       "side": "common",
       "path": "mods/common/wtsouls-1.1.2.jar",
-      "size": 265302,
-      "sha1": "c7c0869dc54323e3a58d2f2432575ad2868df2e1"
+      "size": 267578,
+      "sha1": "b9303a3be1a197c3146f2666486338aad8bd33d4"
     },
     {
       "name": "wtspellscompat-1.1.2.jar",
       "side": "common",
       "path": "mods/common/wtspellscompat-1.1.2.jar",
-      "size": 93042,
-      "sha1": "ffe5acc49d5ee83c80a5128447bb4547189ac3f4"
+      "size": 129312,
+      "sha1": "ef608bc57f0b7f143f6f228706ede08e133172dd"
     },
     {
       "name": "wtumbrella-1.1.0.jar",
@@ -1072,15 +1086,15 @@
       "name": "wtvanilla-1.5.2.jar",
       "side": "common",
       "path": "mods/common/wtvanilla-1.5.2.jar",
-      "size": 1137296,
-      "sha1": "3aef462b01ea0a51f403acdaffb94484224dec5e"
+      "size": 1143458,
+      "sha1": "c0ee5105150db826d41a2448f0d14181f31df67d"
     },
     {
       "name": "wtvillagers-1.2.3.jar",
       "side": "common",
       "path": "mods/common/wtvillagers-1.2.3.jar",
-      "size": 395614,
-      "sha1": "d3092eb1c2e96bfe115d1d396b3a036ec3861ea2"
+      "size": 397011,
+      "sha1": "82c0fdf5381e9b47af7b232b833cfefbd682dc33"
     },
     {
       "name": "xercamusic-neoforge-1.21.1-2.0.0.jar",
@@ -1125,11 +1139,32 @@
       "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72"
     },
     {
+      "name": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "side": "client",
+      "path": "mods/client/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "size": 122050,
+      "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257"
+    },
+    {
       "name": "cinematiczoom-tix-2.0.0.jar",
       "side": "client",
       "path": "mods/client/cinematiczoom-tix-2.0.0.jar",
       "size": 23187,
       "sha1": "a0fbc685e4608843906b42366ba0d9eee0944cef"
+    },
+    {
+      "name": "cullparticles-neoforge-1.21-1.0.0.jar",
+      "side": "client",
+      "path": "mods/client/cullparticles-neoforge-1.21-1.0.0.jar",
+      "size": 13126,
+      "sha1": "794daa696ee722ceac8230005103413c26f2a1e8"
+    },
+    {
+      "name": "dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar",
+      "side": "client",
+      "path": "mods/client/dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar",
+      "size": 123086,
+      "sha1": "36344d9c36c39c6d1e2245871a0ecd78705a0278"
     },
     {
       "name": "drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar",
@@ -1392,4 +1427,4 @@
     }
   ],
   "generated": "2026-12-16T11:00:34.0000000Z"
-}
+}
