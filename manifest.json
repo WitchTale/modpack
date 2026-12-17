@@ -2,13 +2,13 @@
   "profileName": "WitchTale",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
-  "updatedAt": "2026-12-17T03:30:05.0334740Z",
+  "updatedAt": "2026-12-17T05:49:25.0000000Z",
   "counts": {
-    "total": 197,
-    "common": 157,
-    "client": 27,
+    "common": 158,
+    "client": 26,
     "server": 3,
-    "optional": 10
+    "optional": 10,
+    "total": 197
   },
   "mods": [
     {
@@ -542,6 +542,13 @@
       "path": "mods/common/letsdocompat-neoforge-2.3.1.jar",
       "size": 28635,
       "sha1": "5bc9d88a18793a808ecce9bab0218995c1b9f5c3"
+    },
+    {
+      "name": "LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
+      "side": "common",
+      "path": "mods/common/LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
+      "size": 432506,
+      "sha1": "7f3963c6031fdbcd80742de2b06c0de55757f2d6"
     },
     {
       "name": "lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -1230,13 +1237,6 @@
       "sha1": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa"
     },
     {
-      "name": "LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
-      "side": "client",
-      "path": "mods/client/LibGuiFoxified-0.1.1+11.1.0+1.21.1.jar",
-      "size": 432506,
-      "sha1": "7f3963c6031fdbcd80742de2b06c0de55757f2d6"
-    },
-    {
       "name": "melody_neoforge_1.0.10_MC_1.21.jar",
       "side": "client",
       "path": "mods/client/melody_neoforge_1.0.10_MC_1.21.jar",
@@ -1392,4 +1392,4 @@
     }
   ],
   "generated": "2026-12-16T11:00:34.0000000Z"
-}
+}
